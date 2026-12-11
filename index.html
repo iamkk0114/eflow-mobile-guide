@@ -699,6 +699,16 @@ footer{margin-top:30px}
   </ul>
 </div></details>
 
+<details><summary>出現「驗證失敗」「登入失敗，請再試一次」，或一直無法用 Face ID／指紋確認</summary><div>
+  <span class="say">登入失敗，請再試一次。如果一直失敗，請聯絡管理員</span>
+  <p>瀏覽器或手機自己也可能跳出「驗證失敗」，或按了之後沒有跳出 Face ID／指紋的視窗。最常見的是下面兩種原因：</p>
+  <ul>
+    <li><strong>電腦的 Chrome</strong>：Chrome 要<strong>登入 Google 帳號並開啟「密碼」的同步</strong>，否則安卓手機建立的通行密鑰，在電腦上會找不到；電腦上建立的也不會同步到手機。到 Chrome 右上角 <kbd>⋮</kbd> →「設定」→「你和 Google」→「同步處理和 Google 服務」→「管理同步處理的內容」，把「密碼」（新版可能叫「密碼和密碼金鑰」）打開，再重新登入一次。選項名稱可能因 Chrome 版本略有不同，找不到時在設定頁上方的搜尋框輸入「同步」。iPhone 建立的通行密鑰不會出現在 Windows 的 Chrome，請照「可以在電腦上也用嗎？」那一題掃 QR 碼登入。</li>
+    <li><strong>iPhone</strong>：通行密鑰存在 Apple 的「<strong>密碼</strong>」App（iCloud 鑰匙圈）。這個 App 被刪掉的話，可能沒辦法正確驗證。請到 App Store 搜尋「密碼」，裝回 Apple 出的那一個（白底、鑰匙圖示）。再到「設定」→ 最上面您的名字 →「iCloud」→「密碼」（舊版叫「密碼與鑰匙圈」）確認已開啟，並到「設定」→「一般」→「自動填寫與密碼」確認「密碼」有勾選，然後重新試一次。</li>
+  </ul>
+  <p>確認過還是不行，請把畫面截圖傳給管理員。</p>
+</div></details>
+
 <details><summary>iPhone 從主畫面圖示打開，又要我登入一次</summary><div>
   <p>正常。iPhone 主畫面的圖示和 Safari 是分開的，第一次從圖示開啟要再按一次「登入」用 Face ID 確認，之後就會記住。</p>
 </div></details>
@@ -720,6 +730,7 @@ footer{margin-top:30px}
 
 <details><summary>可以在電腦上也用嗎？</summary><div>
   <p>可以。在電腦開啟登入頁，按「登入」，選「使用手機」並用手機掃描畫面上的 QR 碼登入；登入後再到右上角「通行密鑰」頁新增這台電腦。建議至少有兩台裝置（例如手機＋電腦），一台遺失時還能用另一台登入。</p>
+  <p>用 Chrome 的話，Chrome 要先登入 Google 帳號並開啟「密碼」的同步，否則會驗證失敗（見上面「出現『驗證失敗』『登入失敗，請再試一次』」那一題）。</p>
 </div></details>
 
 <footer class="muted">
