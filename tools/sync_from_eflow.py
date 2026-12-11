@@ -7,6 +7,7 @@ eflow 是給各公司安裝的產品，文件不能寫特定公司的網址（ef
 寫出 index.html。任何一處找不到就停下來（代表 eflow 那邊的文字改了，要更新下面的對照）。
 """
 import sys
+from pathlib import Path
 
 URL = "https://junbai.cc"
 
@@ -37,12 +38,15 @@ REPLACE = [
 def main(src: str) -> None:
     s = open(src, encoding="utf-8").read()
     for old, new in REPLACE:
-        if old not in s:
+        n = s.count(old)
+        if n == 0:
             sys.exit(f"找不到：{old[:40]}…（eflow 的教學頁文字改了，請更新 tools/sync_from_eflow.py）")
+        if old in ("</style>", "<body>\n") and n != 1:
+            sys.exit(f"「{old.strip()}」出現 {n} 次，選單只能插一次，請更新 tools/sync_from_eflow.py")
         s = s.replace(old, new)
     if "請問管理員" in s:
         sys.exit("還有「請問管理員」沒換成正式網址，請更新 tools/sync_from_eflow.py")
-    open("index.html", "w", encoding="utf-8").write(s)
+    (Path(__file__).resolve().parent.parent / "index.html").write_text(s, encoding="utf-8")
     print("已寫出 index.html")
 
 
