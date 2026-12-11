@@ -1,0 +1,44 @@
+/* 使用說明、系統架構共用的樣式（註冊教學 index.html 的樣式寫在它自己的檔案裡） */
+:root{--brand:#e8890c;--brand-l:#fdf1e1;--brand-d:#a85f00;--fg:#1f2430;--muted:#6b7280;--line:#e2e5ea;--bg:#f4f5f7;--card:#fff;--blue:#1a5fb4;--ok:#1e7e46;--bad:#c62828}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+main{max-width:920px;margin:0 auto;padding:0 16px 40px}
+h1{font-size:1.6rem;margin:18px 0 6px}
+h2{font-size:1.3rem;margin:26px 0 8px}
+h3{font-size:1.1rem;margin:16px 0 6px}
+a{color:var(--blue)}
+.muted{color:var(--muted);font-size:.92em}
+.sitenav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.sitenav div{max-width:920px;margin:0 auto;display:flex;gap:4px;padding:6px 12px;overflow-x:auto}
+.sitenav a{white-space:nowrap;padding:8px 12px;border-radius:10px;text-decoration:none;color:var(--fg);font-weight:600}
+.sitenav a.on{background:var(--brand-l);color:var(--brand-d)}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 16px}
+.toc ol{margin:4px 0;padding-left:22px}
+.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.sec > h2{margin-top:4px}
+.cols{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start}
+.cols > .txt{flex:1 1 320px;min-width:0}
+figure{margin:8px 0;flex:0 1 300px;text-align:center}
+figure img{width:100%;max-width:300px;border:1px solid var(--line);border-radius:16px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+figure.wide{flex:1 1 100%}
+figure.wide img{max-width:100%;border-radius:8px}
+figcaption{font-size:14px;color:var(--muted);margin-top:4px}
+b.k{background:var(--brand-l);border-radius:5px;padding:0 4px;font-weight:600}
+.tip{background:#eef5ff;border:1px solid #c9dcf7;border-radius:12px;padding:10px 14px;margin:10px 0}
+.warn{background:#fff6e5;border:1px solid #f3d39a;border-radius:12px;padding:10px 14px;margin:10px 0}
+.soon{background:#f1f2f4;border:1px dashed #c5cbd6;border-radius:12px;padding:10px 14px;color:var(--muted)}
+table{border-collapse:collapse;width:100%}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{white-space:nowrap}
+/* 架構圖 */
+.arch{display:flex;flex-direction:column;align-items:stretch;gap:6px}
+.layer{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.layer h3{margin:0 0 6px;font-size:1rem;color:var(--muted)}
+.boxes{display:flex;flex-wrap:wrap;gap:8px}
+.box{flex:1 1 150px;border:2px solid var(--line);border-radius:10px;padding:8px 10px;background:#fafbfc}
+.box b{display:block}
+.box small{color:var(--muted)}
+.box.main{border-color:var(--brand);background:var(--brand-l)}
+.box.ext{border-style:dashed}
+.down{text-align:center;color:var(--muted);font-size:14px;line-height:1.3}
+footer{margin-top:30px}

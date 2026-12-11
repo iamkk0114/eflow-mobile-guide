@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>系統架構｜簽核系統</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<nav class="sitenav"><div><a href="index.html">註冊與安裝</a><a href="usage.html">使用說明</a><a href="architecture.html" class="on">系統架構</a></div></nav>
+<main>
+
+<h1>系統架構</h1>
+<p>給同仁看的簡化版：手機和電腦怎麼連到系統、系統裡有哪些功能、資料放在哪裡、會和哪些外部系統往來。</p>
+
+<div class="arch">
+  <div class="layer"><h3>您使用的裝置</h3>
+    <div class="boxes">
+      <div class="box"><b>📱 手機</b><small>加到主畫面當 App 用，可拍照、掃 QR Code、收推播</small></div>
+      <div class="box"><b>💻 電腦</b><small>Chrome 等瀏覽器</small></div>
+    </div>
+  </div>
+  <div class="down">▼ 全程 https 加密，用通行密鑰（FIDO2／WebAuthn）登入，不使用密碼</div>
+  <div class="layer"><h3>網址</h3>
+    <div class="boxes"><div class="box"><b>https://junbai.cc</b><small>公司內外都用同一個網址</small></div></div>
+  </div>
+  <div class="down">▼</div>
+  <div class="layer"><h3>簽核系統（公司自己的伺服器）</h3>
+    <div class="boxes">
+      <div class="box main"><b>表單與簽核</b><small>申請、簽核、退回、附件、列印</small></div>
+      <div class="box main"><b>公告與簽到</b><small>公告、簽到文件確認已讀</small></div>
+      <div class="box main"><b>日報</b><small>業務、司機、包裝、倉管日報，主管的日報總覽</small></div>
+      <div class="box main"><b>報表</b><small>從 ERP 讀資料，畫面查詢、下載 Excel、定期寄送</small></div>
+      <div class="box main"><b>業務工具</b><small>效期警示、違規客戶告示板等</small></div>
+      <div class="box main"><b>通知</b><small>系統內 🔔、手機推播、Email</small></div>
+      <div class="box main"><b>後台管理</b><small>只有管理員：人員權限、簽核規則、表單範本</small></div>
+    </div>
+  </div>
+  <div class="down">▼ 資料存在公司伺服器，每天自動備份</div>
+  <div class="layer"><h3>資料</h3>
+    <div class="boxes">
+      <div class="box"><b>資料庫</b><small>單據、簽核紀錄、公告、日報、設定</small></div>
+      <div class="box"><b>附件</b><small>單據附件、日報照片</small></div>
+    </div>
+  </div>
+  <div class="down">▲▼ 和外部系統的往來</div>
+  <div class="layer"><h3>外部系統</h3>
+    <div class="boxes">
+      <div class="box ext"><b>公司 ERP</b><small>報表只讀取；會計傳票匯入只新增「未確認」的傳票，由會計在 ERP 確認</small></div>
+      <div class="box ext"><b>人資員工資料</b><small>每天自動同步部門、主管，只讀需要的欄位</small></div>
+      <div class="box ext"><b>Email、手機推播</b><small>只送單別、單號等通用文字，不送金額與客戶資料</small></div>
+    </div>
+  </div>
+</div>
+
+<section class="sec">
+<h2>安全與紀錄</h2>
+<ul>
+  <li><strong>登入</strong>：用手機或電腦的臉、指紋、PIN 碼確認的通行密鑰（FIDO2／WebAuthn 國際標準，也就是 Passkey），系統不存任何密碼，別人拿到網址也登不進來。</li>
+  <li><strong>簽核內容不能改</strong>：送出的單據內容、簽核紀錄、公告與確認紀錄都有保護，事後不能修改或刪除；每次修改重送都會留下新版本。</li>
+  <li><strong>稽核紀錄</strong>：文件的建立、送出、簽核、退回、撤回、附件等動作都有紀錄，管理員查得到。</li>
+  <li><strong>權限</strong>：每個人看得到的功能、報表依工作角色設定；含成本的報表另外控管。</li>
+  <li><strong>通知不含機密</strong>：Email 與推播只寫單別、單號與狀態，內容要登入系統才看得到。</li>
+</ul>
+</section>
+
+<section class="sec">
+<h2>相關說明</h2>
+<ul>
+  <li><a href="index.html">註冊與安裝</a>：手機、iPhone、電腦怎麼註冊與登入</li>
+  <li><a href="usage.html">使用說明</a>：申請、簽核、公告、通知怎麼用</li>
+</ul>
+</section>
+
+<footer class="muted"><p>此為簡化示意圖，實際設備與設定由系統管理員維護。</p></footer>
+</main>
+</body>
+</html>
