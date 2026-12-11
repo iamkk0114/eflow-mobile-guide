@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>手機註冊與安裝教學（安卓／iPhone）</title>
+<title>手機與電腦註冊與安裝教學（安卓／iPhone／電腦 Chrome）</title>
 <!--
   給同事的獨立教學頁：收到通行密鑰註冊連結與驗證碼後，在手機上完成註冊並加到主畫面。
   這個檔案不屬於網站程式，不會被 eflow 載入；可以直接用 Email、LINE 轉傳，或放在公司共用資料夾。
@@ -33,11 +33,13 @@ b.k{background:var(--brand-l);border-radius:5px;padding:0 4px;font-weight:600}
 .tabbar{display:flex;gap:8px;position:sticky;top:0;z-index:10;background:var(--bg);padding:10px 0 8px}
 .tabbar label{flex:1;text-align:center;padding:12px 8px;border-radius:12px;border:2px solid var(--line);background:#fff;font-weight:700;font-size:1.1rem;cursor:pointer}
 #tab-android:checked ~ .tabbar label[for=tab-android],
-#tab-iphone:checked ~ .tabbar label[for=tab-iphone]{border-color:var(--brand);background:var(--brand-l);color:var(--brand-d)}
+#tab-iphone:checked ~ .tabbar label[for=tab-iphone],
+#tab-pc:checked ~ .tabbar label[for=tab-pc]{border-color:var(--brand);background:var(--brand-l);color:var(--brand-d)}
 #tab-android:focus-visible ~ .tabbar label[for=tab-android],
-#tab-iphone:focus-visible ~ .tabbar label[for=tab-iphone]{outline:3px solid var(--blue)}
+#tab-iphone:focus-visible ~ .tabbar label[for=tab-iphone],
+#tab-pc:focus-visible ~ .tabbar label[for=tab-pc]{outline:3px solid var(--blue)}
 .panel{display:none}
-#tab-android:checked ~ #android, #tab-iphone:checked ~ #iphone{display:block}
+#tab-android:checked ~ #android, #tab-iphone:checked ~ #iphone, #tab-pc:checked ~ #pc{display:block}
 
 /* 每一步 */
 .step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
@@ -69,6 +71,17 @@ b.k{background:var(--brand-l);border-radius:5px;padding:0 4px;font-weight:600}
 .icons{display:flex;justify-content:space-around;font-size:14px;color:var(--blue)}
 .home-ind{height:4px;width:80px;background:#111;border-radius:3px;margin:6px auto 2px;flex:none}
 .nav-a{display:flex;justify-content:space-around;padding:6px 0 9px;font-size:12px;color:#666;flex:none;background:#fff}
+/* 模擬電腦螢幕 */
+.pcw{width:440px;max-width:100%;height:250px;border-radius:10px;background:#1b1d22;padding:8px 8px 14px;box-shadow:0 6px 18px rgba(0,0,0,.18);flex:none}
+.pcw .scr{border-radius:4px}
+.shot:has(.pcw){width:100%;max-width:440px}
+.shot:has(.pcw) .pcw{width:100%}
+.pcw .wcard{max-width:200px}
+.pcw .dialog{top:40px;left:auto;right:12px;width:250px}
+.tog{display:inline-block;width:26px;height:14px;border-radius:8px;background:#1a73e8;vertical-align:middle;position:relative}
+.tog::after{content:"";position:absolute;right:2px;top:2px;width:10px;height:10px;border-radius:50%;background:#fff}
+.pinbox{display:flex;gap:5px;justify-content:center;margin:8px 0}
+.pinbox span{width:22px;height:26px;border:1px solid #c5cbd6;border-radius:5px;display:flex;align-items:center;justify-content:center;font-weight:700}
 /* 系統的網頁內容（照 eflow 的登入卡片） */
 .wcard{background:#fff;border:1px solid var(--line);border-radius:9px;padding:9px}
 .wcard .co{font-weight:700;font-size:12.5px;margin:0 0 2px}
@@ -136,8 +149,9 @@ footer{margin-top:30px}
 <body>
 <main>
 
-<h1>手機註冊與安裝教學</h1>
-<p>這一頁教您用手機完成「通行密鑰」註冊，並把簽核系統加到手機主畫面，之後像 App 一樣一點就開、用臉或指紋登入，不用記密碼。</p>
+<h1>手機與電腦註冊與安裝教學</h1>
+<p>這一頁教您用手機完成「通行密鑰」註冊，並把簽核系統加到手機主畫面，之後像 App 一樣一點就開、用臉或指紋登入，不用記密碼。電腦請看「💻 電腦 Chrome」分頁。</p>
+<div class="tip">🔑 本系統的「通行密鑰」採用 <strong>FIDO2／WebAuthn</strong> 國際標準，也就是一般說的 <strong>Passkey（密碼金鑰）</strong>。遇到問題時，可以用「Passkey」「FIDO2」「WebAuthn」加上手機型號、瀏覽器或畫面上的錯誤訊息去搜尋或問 AI。</div>
 
 <div class="box need">
   <h3>開始前請準備</h3>
@@ -151,12 +165,14 @@ footer{margin-top:30px}
   <p class="muted">下面的畫面是示範：系統名稱用預設的「簽核系統」，網址、姓名、員工編號、驗證碼都是虛構的。您實際看到的名稱，以管理員給的連結為準；正式網址見上方。按鈕與訊息文字相同。</p>
 </div>
 
-<p><strong>請先選您的手機：</strong></p>
+<p><strong>請先選您的裝置：</strong></p>
 <input type="radio" name="tab" id="tab-android" class="tabsel" checked>
 <input type="radio" name="tab" id="tab-iphone" class="tabsel">
+<input type="radio" name="tab" id="tab-pc" class="tabsel">
 <div class="tabbar">
   <label for="tab-android">🤖 安卓 Android</label>
   <label for="tab-iphone">📱 iPhone</label>
+  <label for="tab-pc">💻 電腦 Chrome</label>
 </div>
 
 <!-- ============================================================ 安卓 -->
@@ -648,6 +664,89 @@ footer{margin-top:30px}
 
 </section>
 
+<!-- ============================================================ 電腦 Chrome -->
+<section class="panel" id="pc">
+
+<div class="tip">電腦建議用 <strong>Chrome</strong>，並更新到最新版（右上角 <kbd>⋮</kbd> →「說明」→「關於 Google Chrome」會自動更新）。太舊的 Chrome 不能把通行密鑰存進 Google 帳號。</div>
+<p>最簡單的做法是讓電腦的 Chrome 和手機<strong>用同一個 Google 帳號同步密碼</strong>：安卓手機註冊好的通行密鑰會自動出現在電腦上，用一組 <strong>6 位數 PIN 碼</strong>確認就能登入，不需要藍牙、也不用再註冊一次。</p>
+
+<div class="step">
+  <div class="head"><span class="num">1</span><h2>Chrome 登入 Google 帳號並開啟密碼同步</h2></div>
+  <ol>
+    <li>按 Chrome 右上角的大頭貼，<strong>登入跟手機同一個 Google 帳號</strong>。</li>
+    <li>右上角 <kbd>⋮</kbd> →「設定」→「你和 Google」→「同步處理和 Google 服務」→「管理同步處理的內容」，把「<strong>密碼</strong>」（新版可能叫「密碼和密碼金鑰」）打開。</li>
+  </ol>
+  <div class="tip">選項名稱可能因 Chrome 版本略有不同，找不到時在設定頁上方的搜尋框輸入「同步」。</div>
+  <div class="shots">
+    <div class="shot"><div class="pcw"><div class="scr">
+      <div class="bar-c"><span>‹ ›</span><span class="url">chrome://settings/syncSetup/advanced</span><span class="dots">⋮</span></div>
+      <div class="body">
+        <div class="wcard"><h4>管理同步處理的內容</h4>
+          <p>書籤　<span class="tog"></span></p>
+          <p class="hl"><strong>密碼和密碼金鑰</strong>　<span class="tog"></span></p>
+          <p>歷史記錄　<span class="tog"></span></p>
+        </div>
+      </div>
+    </div></div><div class="cap">把「密碼」打開</div></div>
+  </div>
+</div>
+
+<div class="step">
+  <div class="head"><span class="num">2</span><h2>開正式網址，按「登入」</h2></div>
+  <ol>
+    <li>在網址列輸入<strong>正式網址 https://junbai.cc</strong>（不要用註冊連結），按<b class="k">登入</b>。</li>
+    <li>Chrome 會問要不要用已儲存的密碼金鑰登入，選您的名字（下面寫「Google 密碼管理工具」的那一個）。</li>
+  </ol>
+  <div class="shots">
+    <div class="shot"><div class="pcw"><div class="scr">
+      <div class="bar-c"><span>‹ ›</span><span class="url">eflow.example.com/login</span><span class="dots">⋮</span></div>
+      <div class="body">
+        <div class="wcard"><p class="co">○○股份有限公司</p><h4>簽核系統登入</h4><div class="wbtn">登入</div></div>
+        <div class="dialog"><div class="t">要使用已儲存的密碼金鑰登入 eflow.example.com 嗎？</div>
+          <div class="acct hl"><div class="avatar">王</div><div>王小明<br><span class="wmuted">Google 密碼管理工具</span></div></div>
+          <div class="btns"><span>取消</span></div>
+        </div>
+      </div>
+    </div></div><div class="cap">選 Google 密碼管理工具裡的那一個</div></div>
+  </div>
+</div>
+
+<div class="step">
+  <div class="head"><span class="num">3</span><h2>輸入 6 位數 PIN 碼</h2></div>
+  <ul>
+    <li><strong>第一次</strong>在這台電腦用，Chrome 會請您<strong>建立</strong>或<strong>輸入</strong> Google 密碼管理工具的 PIN 碼（預設 6 位數）。這組 PIN 碼跟著您的 Google 帳號，之後在別台電腦也用同一組，請記好。</li>
+    <li>之後每次登入，Chrome 會請您輸入這組 PIN 碼（有些電腦也可以改用 Windows Hello 或 Mac 的 Touch ID）。</li>
+  </ul>
+  <div class="shots">
+    <div class="shot"><div class="pcw"><div class="scr">
+      <div class="bar-c"><span>‹ ›</span><span class="url">eflow.example.com/login</span><span class="dots">⋮</span></div>
+      <div class="body">
+        <div class="dim"></div>
+        <div class="dialog"><div class="t">輸入 Google 密碼管理工具 PIN 碼</div>
+          <div class="pinbox"><span>•</span><span>•</span><span>•</span><span>•</span><span></span><span></span></div>
+          <div class="btns"><span>取消</span><span>確定</span></div>
+        </div>
+      </div>
+    </div></div><div class="cap">輸入 6 位數 PIN 碼</div></div>
+  </div>
+</div>
+
+<div class="step">
+  <div class="head"><span class="num">4</span><h2>加到書籤</h2></div>
+  <p>登入後按網址列右邊的 ☆ 加到書籤；也可以按 <kbd>⋮</kbd> →「投放、儲存及分享」→「安裝網頁應用程式」（或「將這個網頁安裝成應用程式」），或按網址列右側出現的安裝圖示，之後從桌面圖示開啟。以後一律從這裡進入，不要再點註冊連結。</p>
+</div>
+
+<div class="step">
+  <div class="head"><span class="num">?</span><h2>手機是 iPhone，或電腦沒有出現通行密鑰</h2></div>
+  <p>iPhone 的通行密鑰存在 iCloud，不會同步到 Windows 的 Chrome（用 Mac 的人登入同一個 Apple 帳號就可以直接用）。這時有兩個做法：</p>
+  <ol>
+    <li><strong>請管理員發一個註冊連結，在電腦上註冊</strong>（建議）：把連結複製貼到電腦的 Chrome，輸入驗證碼後按<b class="k">建立通行密鑰</b>。Chrome 問要存在哪裡時，選 <strong>Google 密碼管理工具</strong>，用 6 位數 PIN 碼確認。存進 Google 帳號後，換電腦也能用。</li>
+    <li><strong>用手機掃 QR 碼</strong>（備案）：登入頁按<b class="k">登入</b>，選「使用其他裝置」或「使用手機」，用已註冊的手機掃畫面上的 QR 碼。電腦和手機都要開藍牙，<strong>桌機常常沒有藍牙，可能用不了</strong>。登入後 10 分鐘內，到右上角「通行密鑰」頁按「在這台裝置新增通行密鑰」。</li>
+  </ol>
+</div>
+
+</section>
+
 <!-- ============================================================ 常見問題 -->
 <h2 style="margin-top:28px">常見問題</h2>
 
@@ -706,7 +805,7 @@ footer{margin-top:30px}
   <span class="say">登入失敗，請再試一次。如果一直失敗，請聯絡管理員</span>
   <p>瀏覽器或手機自己也可能跳出「驗證失敗」，或按了之後沒有跳出 Face ID／指紋的視窗。最常見的是下面兩種原因：</p>
   <ul>
-    <li><strong>電腦的 Chrome</strong>：Chrome 要<strong>登入 Google 帳號並開啟「密碼」的同步</strong>，否則安卓手機建立的通行密鑰，在電腦上會找不到；電腦上建立的也不會同步到手機。到 Chrome 右上角 <kbd>⋮</kbd> →「設定」→「你和 Google」→「同步處理和 Google 服務」→「管理同步處理的內容」，把「密碼」（新版可能叫「密碼和密碼金鑰」）打開，再重新登入一次。選項名稱可能因 Chrome 版本略有不同，找不到時在設定頁上方的搜尋框輸入「同步」。iPhone 建立的通行密鑰不會出現在 Windows 的 Chrome，請照「可以在電腦上也用嗎？」那一題掃 QR 碼登入。</li>
+    <li><strong>電腦的 Chrome</strong>：Chrome 要<strong>登入 Google 帳號並開啟「密碼」的同步</strong>，否則安卓手機建立的通行密鑰，在電腦上會找不到；電腦上建立的也不會同步到手機。到 Chrome 右上角 <kbd>⋮</kbd> →「設定」→「你和 Google」→「同步處理和 Google 服務」→「管理同步處理的內容」，把「密碼」（新版可能叫「密碼和密碼金鑰」）打開，再重新登入一次。選項名稱可能因 Chrome 版本略有不同，找不到時在設定頁上方的搜尋框輸入「同步」。iPhone 建立的通行密鑰不會出現在 Windows 的 Chrome，請照「💻 電腦 Chrome」分頁最後一段，請管理員發註冊連結在電腦上註冊。</li>
     <li><strong>iPhone</strong>：通行密鑰存在 Apple 的「<strong>密碼</strong>」App（iCloud 鑰匙圈）。這個 App 被刪掉的話，可能沒辦法正確驗證。請到 App Store 搜尋「密碼」，裝回 Apple 出的那一個（白底、鑰匙圖示）。再到「設定」→ 最上面您的名字 →「iCloud」→「密碼」（舊版叫「密碼與鑰匙圈」）確認已開啟，並到「設定」→「一般」→「自動填寫與密碼」確認「密碼」有勾選，然後重新試一次。</li>
   </ul>
   <p>確認過還是不行，請把畫面截圖傳給管理員。</p>
@@ -732,9 +831,19 @@ footer{margin-top:30px}
 </div></details>
 
 <details><summary>可以在電腦上也用嗎？</summary><div>
-  <p>可以。在電腦開啟登入頁，按「登入」，選「使用手機」並用手機掃描畫面上的 QR 碼登入；登入後再到右上角「通行密鑰」頁新增這台電腦。建議至少有兩台裝置（例如手機＋電腦），一台遺失時還能用另一台登入。</p>
-  <p>電腦請直接開正式網址 <strong>https://junbai.cc</strong>（建議加到書籤），不要用註冊連結進入：註冊連結只能用一次，用過再開會出現「註冊連結無效或已過期」。</p>
-  <p>用 Chrome 的話，Chrome 要先登入 Google 帳號並開啟「密碼」的同步，否則會驗證失敗（見上面「出現『驗證失敗』『登入失敗，請再試一次』」那一題）。</p>
+  <p>可以，步驟請看上方的「💻 電腦 Chrome」分頁。重點：</p>
+  <ul>
+    <li>電腦的 Chrome 登入跟手機同一個 Google 帳號並開啟「密碼」同步，安卓手機註冊的通行密鑰就會出現在電腦上，用 6 位數 PIN 碼確認。</li>
+    <li>手機是 iPhone：請管理員發一個註冊連結，在電腦上註冊。</li>
+    <li>掃 QR 碼是備案，電腦和手機都要開藍牙，桌機常常沒有藍牙。</li>
+    <li>電腦請直接開正式網址 <strong>https://junbai.cc</strong>（建議加到書籤），不要用註冊連結進入：註冊連結只能用一次，用過再開會出現「註冊連結無效或已過期」。</li>
+  </ul>
+  <p>建議至少有兩台裝置（例如手機＋電腦），一台遺失時還能用另一台登入。</p>
+</div></details>
+
+<details><summary>遇到這裡沒寫的問題，可以問 AI 嗎？</summary><div>
+  <p>可以。本系統的通行密鑰採用 <strong>FIDO2／WebAuthn</strong> 標準（Passkey、密碼金鑰），和 Google、Apple、Microsoft 帳號的通行密鑰是同一種技術。問的時候附上：「Passkey（FIDO2／WebAuthn）」、手機或電腦型號、瀏覽器與版本、畫面上的錯誤訊息（或截圖），例如「iPhone 15 Safari 用 Passkey 登入出現登入失敗」。</p>
+  <p>請不要把註冊連結、驗證碼或 PIN 碼貼給 AI 或任何人。</p>
 </div></details>
 
 <footer class="muted">
