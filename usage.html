@@ -11,7 +11,7 @@
 <main>
 
 <h1>使用說明</h1>
-<p>這一頁說明每個人都會用到的功能：看首頁、送出申請、簽核、公告與簽到、通知。還沒註冊的話，請先看<a href="index.html">註冊與安裝</a>。</p>
+<p>這一頁說明每個人都會用到的功能：看首頁、送出申請、簽核、公告與簽到、通知，以及業務日報。還沒註冊的話，請先看<a href="index.html">註冊與安裝</a>。</p>
 <p class="muted">畫面是用虛構的人名與單據截的（例如「李業務」「吳財務」）。您看到的選單會依您的工作與權限不同，沒有出現的功能代表您用不到，不是壞掉。</p>
 
 <div class="toc"><strong>目錄</strong>
@@ -23,7 +23,7 @@
   <li><a href="#announce">公告與簽到文件</a></li>
   <li><a href="#notify">通知與通知設定</a></li>
   <li><a href="#pc">在電腦上使用</a></li>
-  <li><a href="#daily">業務日報（撰寫中）</a></li>
+  <li><a href="#daily">業務日報</a></li>
   <li><a href="#reports">日報總覽、報表（撰寫中）</a></li>
 </ol></div>
 
@@ -143,7 +143,111 @@
 
 <section class="sec" id="daily">
 <h2>8. 業務日報</h2>
-<div class="soon">撰寫中。其他日報（司機、包裝、倉管）功能還在調整，之後再補。</div>
+<p>業務每天出門、拜訪客戶、回家的紀錄都填在這裡，月底再用它申請油資、ETC、停車費。沒有「填寫業務日報」權限的人看不到這一節的功能。</p>
+<div class="soon">其他日報（司機、包裝、倉管）功能還在調整，之後再補。</div>
+
+<h3>一天的流程</h3>
+<div class="cols">
+  <div class="txt">
+    <ol>
+      <li><strong>出門前</strong>：打開首頁，「今天的業務日報」點<b class="k">看今天的業務日報</b>（或按底部的<b class="k">日報</b>→「業務日報」）。選交通工具、填<strong>出門里程</strong>與出門時間，按<b class="k">📷 拍照</b>拍里程表，再按<b class="k">儲存</b>。</li>
+      <li><strong>到客戶那裡</strong>：按<b class="k">＋ 新增拜訪</b>（首頁也有這顆鈕），選客戶、到達時間、目的，按<b class="k">儲存</b>。</li>
+      <li><strong>離開客戶時</strong>：在日報下方點那一筆拜訪，補上<strong>離開時間</strong>、里程、停車費、有沒有成交，再儲存。</li>
+      <li><strong>到家後</strong>：回到今天的日報，填<strong>到家里程</strong>與到家時間、拍到家里程照片，按<b class="k">儲存</b>。</li>
+    </ol>
+    <div class="tip">每一步都可以先存、之後再補。日報上方紅色的「<strong>還缺</strong>」會列出還沒填的東西（例如到家里程、某一筆的離開時間），補完就會消失。</div>
+    <ul>
+      <li>時間是 5 分鐘一格。填當天時，到達時間預設是最接近現在的時間；補填以前的日子時，預設接在前一個時間後面。選單不會列出比前一個時間還早的時間，都可以自己改。</li>
+      <li>要補前一天：按日期旁的 ‹ 回前一天，或從「月總表」點那一天。</li>
+      <li>請假一整天：勾日報最上面的<b class="k">整天請假</b>（名稱可能依公司設定不同）再儲存，就不用填里程，也不會被提醒。有拜訪的那天不能勾。</li>
+      <li>填到一半沒訊號或不小心關掉，用同一支手機重新打開同一頁，會問要不要把剛剛打的帶回來（登出後就不會保留）。</li>
+      <li>如果在別的手機或電腦改過同一天的日報，舊畫面按儲存不會蓋掉新的內容，會提示「被改過了」並顯示最新的。</li>
+    </ul>
+  </div>
+  <figure><img src="img/usage/daily_home_phone.webp" alt="首頁的今天的業務日報" loading="lazy"><figcaption>首頁：今天的業務日報、＋ 新增拜訪</figcaption></figure>
+  <figure><img src="img/usage/daily_day_phone.webp" alt="當天的業務日報" loading="lazy"><figcaption>當天的日報：還缺、里程與照片、下方是拜訪</figcaption></figure>
+</div>
+
+<h3>里程表照片</h3>
+<div class="warn">
+  <ul>
+    <li>出門、到家各要一張里程表照片，會計核對油資時會看。</li>
+    <li>請<strong>直接拍</strong>，或從相簿選<strong>手機自己拍的原始照片</strong>。截圖、LINE 傳來或修過的照片沒有拍攝時間，系統不收。</li>
+    <li>選好照片就會自動上傳，旁邊會顯示拍攝與上傳時間。拍攝日期和日報日期不同時會標紅色提醒，請確認沒有選錯照片。</li>
+    <li>要換照片就再拍或再選一張。</li>
+  </ul>
+</div>
+
+<h3>新增拜訪</h3>
+<div class="cols">
+  <div class="txt">
+    <ol>
+      <li>在「客戶」打<strong>名稱</strong>或<strong>客戶編號</strong>（可以用 *，例如 AA11*），下面會列出符合的客戶，點一下就選好。預設只找「我的客戶」，找不到可以切<b class="k">全部客戶</b>。最近去過的客戶會排前面。</li>
+      <li>名單上沒有的新點，按<b class="k">名單外新點，自己輸入名稱</b>。</li>
+      <li>選到達時間；離開時間可以等離開時再填。</li>
+      <li><strong>里程</strong>：可以只打末 3 位，前面的數字會照上一筆自動補。</li>
+      <li><strong>目的</strong>可以複選。選「其它」要寫一句說明（例如：送樣品）。</li>
+      <li>成交選「是」或「否」，有停車費就填，按<b class="k">儲存</b>。</li>
+    </ol>
+    <ul>
+      <li>里程比上一筆少、一下子多太多（例如只打末 3 位補錯了），或今天出門里程比前一天到家少，畫面會提醒，但仍然可以存。</li>
+      <li>選到的客戶如果有違規處理中、停止供貨等狀況，會跳出黃色提醒，只提醒、不擋填寫。</li>
+      <li>拜訪中想查庫存，有權限的話上方會有<b class="k">查可用量</b>，按了會開新分頁，填到一半的拜訪不會不見。</li>
+      <li>停車收據請照舊交紙本給會計。</li>
+    </ul>
+  </div>
+  <figure><img src="img/usage/daily_visit_search_phone.webp" alt="搜尋客戶" loading="lazy"><figcaption>打字搜尋客戶，點一下就選好</figcaption></figure>
+  <figure><img src="img/usage/daily_visit_form_phone.webp" alt="新增拜訪的欄位" loading="lazy"><figcaption>到達、離開時間、里程、目的、成交、停車費</figcaption></figure>
+</div>
+
+<h3>隔天中午 12 點上鎖、早上提醒</h3>
+<div class="cols">
+  <div class="txt">
+    <ul>
+      <li>每天的日報到<strong>隔天中午 12 點</strong>會鎖住（週五的在週六中午，週末、假日照算），日報上會寫幾點鎖。</li>
+      <li>鎖住之後只能改<strong>停車費</strong>（點那一筆拜訪），其他內容要改請找<strong>直屬主管</strong>在那天的日報按「解鎖」，改完由主管重新上鎖。</li>
+      <li>前一天的日報沒填完整，或上班日完全沒填也沒勾請假，<strong>隔天早上 9～12 點</strong>會收到提醒（鈴鐺，以及有開的 Email 或推播）。請在中午鎖住前補好。</li>
+    </ul>
+  </div>
+  <figure><img src="img/usage/daily_locked_phone.webp" alt="已鎖住的日報" loading="lazy"><figcaption>鎖住的日報只能看</figcaption></figure>
+  <figure><img src="img/usage/daily_locked_visit_phone.webp" alt="鎖住後只能改停車費" loading="lazy"><figcaption>鎖住後點拜訪，只能改停車費</figcaption></figure>
+</div>
+
+<h3>月總表</h3>
+<p>日報上方點<b class="k">月總表</b>，可以看這個月每天的里程、拜訪、成交、停車費，以及依目前每公里補助試算的金額。上方黃色提醒會列出還沒填完整或沒填的日子，點日期就能過去補。旁邊的「<strong>里程照片</strong>」可以看整個月的里程表照片。</p>
+<figure class="wide"><img src="img/usage/daily_month_pc.webp" alt="業務日報月總表" loading="lazy"><figcaption>月總表（電腦畫面）：上面是試算金額，下面是每天的里程</figcaption></figure>
+
+<h3>我的客戶</h3>
+<div class="cols">
+  <div class="txt">
+    <p>日報上方點<b class="k">我的客戶</b>，列出鼎新客戶主檔上屬於您的客戶，每家的上次拜訪、這段期間拜訪幾次、成交幾次、最近下單日與業績。出門前看一下，知道今天該去哪幾家：</p>
+    <ul>
+      <li>🔴 <strong>該去了</strong>：很久沒拜訪，但近一年有下單。</li>
+      <li>🟡 <strong>常去沒業績</strong>：這段期間去了好幾次，但沒有業績。</li>
+      <li>⚪ <strong>沉睡</strong>：很久沒下單，但一年內有買過。</li>
+      <li>🔵 <strong>還沒買過</strong>：用上方「篩選產品」選了某些產品時才會出現，代表近一年有下單、但沒買過這些產品，推新品時可以參考。</li>
+    </ul>
+    <p>自己的客戶如果有違規處理中或停止供貨，會列在這一頁最上面。天數與次數的門檻由公司設定，畫面上會寫。業績每天凌晨更新，只到前一天。下方「本月的我」是這個月的拜訪次數、成交率、里程與費用，和上個月比。清單可以按<b class="k">下載 Excel</b>。</p>
+  </div>
+  <figure><img src="img/usage/daily_clients_phone.webp" alt="我的客戶" loading="lazy"><figcaption>我的客戶：有標記的排在前面</figcaption></figure>
+</div>
+
+<h3>月底：申請油資、ETC、停車費</h3>
+<div class="cols">
+  <div class="txt">
+    <ol>
+      <li>先到<strong>月總表</strong>確認每天都填了出門與到家里程（有缺的日子系統不讓送出，會列出是哪幾天）。</li>
+      <li>從首頁的「我要申請」（底部有<b class="k">申請</b>的話也可以按它，或到「更多」），選「<strong>油資、ETC、停車費申請單</strong>」（名稱可能依公司設定不同；沒看到的話點「全部…種申請單」）。</li>
+      <li>選<strong>申請月份</strong>（預設是上個月），填這個月的 <strong>ETC 總額</strong>，按<b class="k">送出簽核</b>。每天的里程、油資與停車費會從日報自動帶入。</li>
+    </ol>
+    <ul>
+      <li>送出後，<strong>那個月的日報就不能再改</strong>。被退回或自己撤回之後可以改，改完再送。</li>
+      <li>核准後那個月就關帳，只能查詢。</li>
+      <li>收據照舊交紙本給會計。</li>
+    </ul>
+  </div>
+  <figure><img src="img/usage/daily_claim_phone.webp" alt="油資、ETC、停車費申請單" loading="lazy"><figcaption>申請單只要選月份、填 ETC</figcaption></figure>
+</div>
 </section>
 
 <section class="sec" id="reports">
