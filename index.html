@@ -144,9 +144,15 @@ details[open] summary{border-bottom:1px dashed var(--line);margin-bottom:6px}
 details > div{padding-bottom:12px}
 .say{display:block;background:#fdeaea;color:var(--bad);border-radius:8px;padding:6px 10px;margin:6px 0;font-size:15px}
 footer{margin-top:30px}
+.sitenav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #e2e5ea}
+.sitenav div{max-width:920px;margin:0 auto;display:flex;gap:4px;padding:6px 12px;overflow-x:auto}
+.sitenav a{white-space:nowrap;padding:8px 12px;border-radius:10px;text-decoration:none;color:#1f2430;font-weight:600}
+.sitenav a.on{background:#fdf1e1;color:#a85f00}
+.sitenav ~ main .tabbar{top:52px}
 </style>
 </head>
 <body>
+<nav class="sitenav"><div><a href="index.html" class="on">註冊與安裝</a><a href="usage.html">使用說明</a><a href="architecture.html">系統架構</a></div></nav>
 <main>
 
 <h1>手機與電腦註冊與安裝教學</h1>
@@ -717,6 +723,7 @@ footer{margin-top:30px}
     <li><strong>第一次</strong>在這台電腦用，Chrome 會請您<strong>建立</strong>或<strong>輸入</strong> Google 密碼管理工具的 PIN 碼（預設 6 位數）。這組 PIN 碼跟著您的 Google 帳號，之後在別台電腦也用同一組，請記好。</li>
     <li>之後每次登入，Chrome 會請您輸入這組 PIN 碼（有些電腦也可以改用 Windows Hello 或 Mac 的 Touch ID）。</li>
   </ul>
+  <div class="warn">⌨ <strong>PIN 碼打不進去？</strong>多半是<strong>中文輸入法</strong>開著：數字被當成注音或選字。請先切換成英文輸入（Windows 按 <kbd>Shift</kbd> 或右下角把「中」切成「英」；Mac 按 <kbd>Caps Lock</kbd> 或切換到 ABC），再輸入一次。</div>
   <div class="shots">
     <div class="shot"><div class="pcw"><div class="scr">
       <div class="bar-c"><span>‹ ›</span><span class="url">eflow.example.com/login</span><span class="dots">⋮</span></div>

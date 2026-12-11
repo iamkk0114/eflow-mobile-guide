@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使用說明｜簽核系統</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<nav class="sitenav"><div><a href="index.html">註冊與安裝</a><a href="usage.html" class="on">使用說明</a><a href="architecture.html">系統架構</a></div></nav>
+<main>
+
+<h1>使用說明</h1>
+<p>這一頁說明每個人都會用到的功能：看首頁、送出申請、簽核、公告與簽到、通知。還沒註冊的話，請先看<a href="index.html">註冊與安裝</a>。</p>
+<p class="muted">畫面是用虛構的人名與單據截的（例如「李業務」「吳財務」）。您看到的選單會依您的工作與權限不同，沒有出現的功能代表您用不到，不是壞掉。</p>
+
+<div class="toc"><strong>目錄</strong>
+<ol>
+  <li><a href="#home">登入與首頁</a></li>
+  <li><a href="#apply">送出申請</a></li>
+  <li><a href="#mine">查看我的申請（退回、撤回、作廢）</a></li>
+  <li><a href="#approve">簽核別人的單</a></li>
+  <li><a href="#announce">公告與簽到文件</a></li>
+  <li><a href="#notify">通知與通知設定</a></li>
+  <li><a href="#pc">在電腦上使用</a></li>
+  <li><a href="#daily">業務日報（撰寫中）</a></li>
+  <li><a href="#reports">日報總覽、報表（撰寫中）</a></li>
+</ol></div>
+
+<section class="sec" id="home">
+<h2>1. 登入與首頁</h2>
+<div class="cols">
+  <div class="txt">
+    <ol>
+      <li>從手機主畫面的圖示（或電腦的書籤）開啟，按<b class="k">登入</b>，用臉、指紋或 PIN 碼確認。</li>
+      <li>登入後是<strong>首頁</strong>，最上面的「<strong>需要你處理</strong>」會列出您現在要做的事，例如「待我簽核」「待確認的文件」，數字點下去就到那一頁。</li>
+      <li>首頁下方有「<strong>我要申請</strong>」的按鈕、「我最近的申請」和「最新公告」。</li>
+      <li>手機畫面最下面有一排<strong>底部選單</strong>（例如：首頁、簽核、申請、公告、更多），紅色數字代表有幾件待處理。</li>
+      <li>右上角的 🔔 是<strong>通知</strong>，旁邊的名字可以登出。</li>
+    </ol>
+  </div>
+  <figure><img src="img/usage/login_phone.webp" alt="登入頁" loading="lazy"><figcaption>登入頁：按「登入」</figcaption></figure>
+  <figure><img src="img/usage/home_phone.webp" alt="手機首頁" loading="lazy"><figcaption>首頁：需要你處理、我要申請</figcaption></figure>
+</div>
+<div class="cols">
+  <div class="txt">
+    <h3>找不到某個功能？按「更多」</h3>
+    <p>底部選單放不下的功能都在「<strong>更多</strong>」裡，例如「待我簽核」「我的申請」「通知設定」「通行密鑰」「登出」。</p>
+  </div>
+  <figure><img src="img/usage/more_phone.webp" alt="更多頁" loading="lazy"><figcaption>「更多」頁</figcaption></figure>
+</div>
+</section>
+
+<section class="sec" id="apply">
+<h2>2. 送出申請</h2>
+<div class="cols">
+  <div class="txt">
+    <ol>
+      <li>按底部的<b class="k">申請</b>（底部沒有的話按首頁的「我要申請」，或到「更多」），選要填的單，例如「用印申請單」。</li>
+      <li>最上面會先列出這張單<strong>送出後依序由誰簽核</strong>，可以先確認。</li>
+      <li>照欄位填寫。需要附件的單，可以直接拍照或選檔案（照片會自動縮小並移除位置資訊）。</li>
+      <li>還沒填完可以按<b class="k">儲存草稿</b>，之後到「我的申請」→「草稿」繼續。</li>
+      <li>填好按<b class="k">送出簽核</b>。送出後第一位簽核人會收到通知。</li>
+    </ol>
+    <div class="tip">填到一半不小心關掉或沒訊號，多數單會自動暫存在這台手機，重新打開同一張單就會帶回來。</div>
+  </div>
+  <figure><img src="img/usage/apply_phone.webp" alt="申請頁" loading="lazy"><figcaption>選要填的單</figcaption></figure>
+  <figure><img src="img/usage/form_phone.webp" alt="填單畫面" loading="lazy"><figcaption>填單：上方是簽核流程，最下面是「儲存草稿」「送出簽核」</figcaption></figure>
+</div>
+</section>
+
+<section class="sec" id="mine">
+<h2>3. 查看我的申請</h2>
+<div class="cols">
+  <div class="txt">
+    <p>到「<strong>我的申請</strong>」（手機在「更多」裡，電腦在上方「簽核▾」裡；首頁「我最近的申請」按「看全部」也可以），依狀態分頁籤：簽核中、草稿、已退回、已撤回、已核准、已作廢。點單號可以看內容和<strong>簽核進度</strong>（現在卡在誰、等了幾天）。</p>
+    <table>
+      <tr><th>狀況</th><th>怎麼做</th></tr>
+      <tr><td>被退回</td><td>單上會寫誰退回、原因。按<b class="k">修改並重新送出</b>，改好再送；重送後<strong>從第一關重新簽核</strong>。</td></tr>
+      <tr><td>送出後發現填錯</td><td>簽核中可以按<b class="k">撤回</b>，修改後再送出（同樣從第一關重新簽）。前面的關卡都核准、輪到您本人簽收時，就不能撤回了。</td></tr>
+      <tr><td>不需要了</td><td>已退回或已撤回的單可以按<b class="k">作廢</b>（可填原因）。作廢後不能再送出，內容與紀錄會保留。</td></tr>
+    </table>
+  </div>
+  <figure><img src="img/usage/mine_phone.webp" alt="我的申請" loading="lazy"><figcaption>我的申請：依狀態分頁籤</figcaption></figure>
+  <figure><img src="img/usage/detail_rejected_phone.webp" alt="被退回的單" loading="lazy"><figcaption>被退回的單：看意見後「修改並重新送出」或「作廢」</figcaption></figure>
+</div>
+</section>
+
+<section class="sec" id="approve">
+<h2>4. 簽核別人的單</h2>
+<div class="cols">
+  <div class="txt">
+    <ol>
+      <li>有單輪到您簽時會收到通知，首頁「需要你處理」也會出現「待我簽核」。</li>
+      <li>按底部的<b class="k">簽核</b>（底部沒有的話到「更多」），進「待我簽核」，點單號打開。</li>
+      <li>看完內容與附件，在最下面「<strong>輪到您簽核</strong>」按<b class="k">核准</b>或<b class="k">退回</b>。
+        <ul><li>核准：意見可以不填，單子會往下一關。</li><li><strong>退回：意見必填</strong>，單子會退回申請人，申請人修改後從第一關重簽。</li></ul></li>
+      <li>有些單可以在「待我簽核」勾選多張後<b class="k">核准勾選的</b>一次核准。</li>
+      <li>簽過的單在同一頁的「我簽過的單」查得到。</li>
+    </ol>
+  </div>
+  <figure><img src="img/usage/approvals_phone.webp" alt="待我簽核" loading="lazy"><figcaption>待我簽核</figcaption></figure>
+  <figure><img src="img/usage/detail_approver_phone.webp" alt="簽核畫面" loading="lazy"><figcaption>最下面「輪到您簽核」：核准／退回</figcaption></figure>
+</div>
+</section>
+
+<section class="sec" id="announce">
+<h2>5. 公告與簽到文件</h2>
+<div class="cols">
+  <div class="txt">
+    <ul>
+      <li>按底部的<b class="k">公告</b>看公司公告。紅色數字是還沒看的數量。</li>
+      <li>標示「<strong>待確認</strong>」的是<strong>簽到文件</strong>：請打開讀完內容與附件，按最下面的<b class="k">我已閱讀並了解</b>。系統會記錄您確認的時間，發布的人看得到誰還沒確認。</li>
+      <li>一般公告看過就好，不用按確認；也可以在公告頁按「一般公告全部標為已讀」。</li>
+    </ul>
+  </div>
+  <figure><img src="img/usage/announce_list_phone.webp" alt="公告列表" loading="lazy"><figcaption>公告列表</figcaption></figure>
+  <figure><img src="img/usage/announce_detail_phone.webp" alt="簽到文件" loading="lazy"><figcaption>簽到文件：讀完按「我已閱讀並了解」</figcaption></figure>
+</div>
+</section>
+
+<section class="sec" id="notify">
+<h2>6. 通知與通知設定</h2>
+<div class="cols">
+  <div class="txt">
+    <ul>
+      <li>右上角 🔔 是<strong>系統內的通知</strong>：有單要您簽、您的單被核准或退回、新公告等，都會列在這裡，不管有沒有開手機推播都看得到。</li>
+      <li>要讓手機<strong>直接跳出通知</strong>：到「更多」→<b class="k">通知設定</b>，在每一台要收通知的裝置上按<b class="k">在這台裝置開啟通知</b>，再按「允許」。iPhone 要從主畫面的圖示開啟才有這個選項（設定方法見<a href="index.html">註冊與安裝</a>第 8 步）。</li>
+      <li>同一頁可以改<strong>收件信箱</strong>，或關掉 Email 通知（關掉後鈴鐺與手機推播照常）。</li>
+      <li>Email 與手機推播只會顯示單別、單號與狀態，不會顯示金額或客戶資料，要看內容請登入系統。</li>
+    </ul>
+  </div>
+  <figure><img src="img/usage/notifications_phone.webp" alt="通知列表" loading="lazy"><figcaption>🔔 通知</figcaption></figure>
+  <figure><img src="img/usage/devices_phone.webp" alt="通知設定" loading="lazy"><figcaption>通知設定：手機推播與 Email（圖中「通知已被封鎖」是截圖用的瀏覽器才有的狀態，一般看到的只有按鈕）</figcaption></figure>
+</div>
+</section>
+
+<section class="sec" id="pc">
+<h2>7. 在電腦上使用</h2>
+<p>電腦的功能和手機一樣，選單在畫面最上面（例如「首頁」「簽核▾」「公告」），有 ▾ 的點開還有更多項目。首頁的「待我簽核」在電腦上會直接列出單據，點單號就能簽。電腦怎麼登入請看<a href="index.html">註冊與安裝</a>的「💻 電腦 Chrome」分頁。</p>
+<figure class="wide"><img src="img/usage/home_pc.webp" alt="電腦首頁" loading="lazy"><figcaption>電腦的首頁：上方選單、需要你處理、待我簽核</figcaption></figure>
+</section>
+
+<section class="sec" id="daily">
+<h2>8. 業務日報</h2>
+<div class="soon">撰寫中。其他日報（司機、包裝、倉管）功能還在調整，之後再補。</div>
+</section>
+
+<section class="sec" id="reports">
+<h2>9. 日報總覽、報表</h2>
+<div class="soon">撰寫中，給主管與行政同仁。</div>
+</section>
+
+<section class="sec">
+<h2>遇到問題</h2>
+<ul>
+  <li>登入、註冊、換手機的問題，請看<a href="index.html">註冊與安裝</a>的常見問題。</li>
+  <li>系統的通行密鑰採用 <strong>FIDO2／WebAuthn（Passkey）</strong>標準，可以用這幾個關鍵字加上手機型號與錯誤訊息去搜尋或問 AI。</li>
+  <li>其他問題請聯絡系統管理員，附上畫面截圖最快。</li>
+</ul>
+</section>
+
+<footer class="muted"><p>畫面為示範，選單與按鈕位置可能因權限、手機版本略有不同。</p></footer>
+</main>
+</body>
+</html>
