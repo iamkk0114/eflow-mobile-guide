@@ -11,7 +11,7 @@
 <main>
 
 <h1>使用說明</h1>
-<p>這一頁說明每個人都會用到的功能：看首頁、送出申請、簽核、公告與簽到、通知，以及業務日報。還沒註冊的話，請先看<a href="index.html">註冊與安裝</a>。</p>
+<p>這一頁說明每個人都會用到的功能：看首頁、送出申請、簽核、公告與簽到、通知，以及業務日報、主管看日報與查報表。還沒註冊的話，請先看<a href="index.html">註冊與安裝</a>。</p>
 <p class="muted">畫面是用虛構的人名與單據截的（例如「李業務」「吳財務」）。您看到的選單會依您的工作與權限不同，沒有出現的功能代表您用不到，不是壞掉。</p>
 
 <div class="toc"><strong>目錄</strong>
@@ -24,7 +24,7 @@
   <li><a href="#notify">通知與通知設定</a></li>
   <li><a href="#pc">在電腦上使用</a></li>
   <li><a href="#daily">業務日報</a></li>
-  <li><a href="#reports">日報總覽、報表（撰寫中）</a></li>
+  <li><a href="#reports">日報總覽、報表（主管、行政）</a></li>
 </ol></div>
 
 <section class="sec" id="home">
@@ -252,7 +252,72 @@
 
 <section class="sec" id="reports">
 <h2>9. 日報總覽、報表</h2>
-<div class="soon">撰寫中，給主管與行政同仁。</div>
+<p>這一節給主管與行政、會計同仁：看部屬的日報，以及查鼎新的報表。</p>
+
+<h3>主管：首頁與日報總覽</h3>
+<div class="cols">
+  <div class="txt">
+    <ul>
+      <li>有部屬要填日報的主管，首頁會多兩塊：「<strong>需要你處理</strong>」裡的「n 人昨天日報沒填」（週一或連假後會寫「上個上班日（m/d）」），以及「<strong>各部門日報・今天</strong>」的已填、請假、還沒填人數。點下去就到日報總覽。</li>
+      <li><strong>日報總覽</strong>（選單「日報」→「日報總覽」）列出您看得到的每個人這一天的狀態：已填幾家、請假、沒填。可以按<b class="k">‹ 前一天</b>、<b class="k">後一天 ›</b>切換日期，不是上班日的話沒填不算缺。</li>
+      <li>點姓名就打開那個人那天的日報。「已填」只代表有填，有沒有填完整要點進去看「還缺」。</li>
+      <li>只看得到自己的部屬（各階都算）；有「查看所有人」權限或管理員看得到全部。</li>
+    </ul>
+  </div>
+  <figure><img src="img/usage/mgr_home_phone.webp" alt="主管的首頁" loading="lazy"><figcaption>主管的首頁：昨天沒填幾人、各部門日報・今天</figcaption></figure>
+  <figure><img src="img/usage/mgr_overview_phone.webp" alt="日報總覽" loading="lazy"><figcaption>日報總覽：誰填了、誰請假、誰沒填</figcaption></figure>
+</div>
+<div class="soon">目前只寫業務日報的部分。司機、包裝、倉管日報也會出現在日報總覽，那幾種日報還在調整，之後再補說明。</div>
+
+<h3>業務主管：業務日報總覽與團隊看板</h3>
+<p>日報總覽的「<strong>看月總表 ›</strong>」會到<strong>業務日報總覽</strong>：一人一列，這個月的天數、里程、拜訪、成交、停車費、整天請假、沒填完整與上班日沒填的天數。點員工看那個人的月總表。</p>
+<figure class="wide"><img src="img/usage/mgr_people_pc.webp" alt="業務日報總覽" loading="lazy"><figcaption>業務日報總覽（電腦畫面）</figcaption></figure>
+<p>業務日報總覽上方的<b class="k">團隊看板</b>連到另一頁，一頁看整個業務團隊：</p>
+<ul>
+  <li>最上面是本月業績、客戶覆蓋率（這個月拜訪過的客戶佔所屬客戶的比例）、拜訪次數、成交率、每萬元業績的費用、該去沒去的家數，並和上個月或去年同期比。</li>
+  <li>「團隊成員」一人一列，比團隊平均差很多的格子會標紅底；點名字看那位業務的「我的客戶」。</li>
+  <li>下方有近 12 週拜訪次數，以及三張短名單：流失預警、費用佔業績最高的客戶、路線提醒（一天里程 ÷ 拜訪家數偏高）。</li>
+  <li>業績可以切「自然月」或「結帳月」；業績只到前一天（每天凌晨更新）。</li>
+  <li>點進去要算一下，會先出現「計算中，請稍候…」，請等它出來，不用一直按。</li>
+</ul>
+<figure class="wide"><img src="img/usage/mgr_team_pc.webp" alt="團隊看板" loading="lazy"><figcaption>團隊看板（電腦畫面，數字是虛構的）</figcaption></figure>
+
+<h3>直屬主管：解鎖業務的日報</h3>
+<div class="cols">
+  <div class="txt">
+    <ol>
+      <li>業務的日報過了隔天中午 12 點就鎖住。業務要改鎖住的日報時，從日報總覽點他的名字，或在他的月總表點那一天。</li>
+      <li>按<b class="k">解鎖這天的日報</b>，業務就可以改了。只有<strong>直屬主管</strong>（或管理員）看得到這顆按鈕。只改停車費的話不用解鎖，業務自己就能改。</li>
+      <li>解鎖<strong>不會自動鎖回去</strong>。業務改完後，請回到同一天按<b class="k">重新上鎖</b>。團隊看板上方會列出還在解鎖中的日報，提醒您上鎖。</li>
+    </ol>
+    <p>每次解鎖、上鎖的人和時間都會記在那天的日報上。</p>
+    <div class="warn">業務已經送出那個月的油資、ETC、停車費申請單時，不會出現解鎖按鈕，那個月整個不能改。要改請業務先撤回申請單（或被退回）；已核准的要由公司指定的財務人員作廢申請單後才能改。</div>
+  </div>
+  <figure><img src="img/usage/mgr_unlock_phone.webp" alt="解鎖日報" loading="lazy"><figcaption>主管看到的鎖住日報：「解鎖這天的日報」</figcaption></figure>
+</div>
+
+<h3>報表</h3>
+<div class="cols">
+  <div class="txt">
+    <ol>
+      <li>按底部或上方選單的<b class="k">報表</b>，列出您有權限的報表，每張旁邊有一句說明。看不到需要的報表，請找管理員開權限。</li>
+      <li>點報表名稱，填查詢條件（日期、品號、客戶、業務等，每張不同），按<b class="k">查詢</b>。</li>
+      <li>報表是直接查鼎新，可能要等幾秒到幾十秒，畫面會出現「計算中，請稍候…」。<strong>請不要連按或重新整理</strong>，等它出來就好。</li>
+      <li>查完之後條件會收起來，要改條件點「<strong>查詢條件（點這裡修改）</strong>」。</li>
+      <li>按<b class="k">下載 Excel</b>可以拿到檔案。畫面有時只列前幾筆方便閱讀，Excel 一律是全部資料。</li>
+    </ol>
+    <ul>
+      <li><strong>我的常用條件</strong>（多數報表有）：查詢後可以把這次的條件取個名字存起來（不含日期），下次一點就套用，只有自己看得到。</li>
+      <li>有些報表可以存「<strong>Excel 欄位模板</strong>」，挑好要哪些欄位、順序與排序，下次下載就照這個樣子。</li>
+      <li>客戶、業務、分類等選項清單每天早上自動更新；鼎新剛新增的資料沒出現在選項裡，可以按<b class="k">更新清單</b>。</li>
+      <li>同一組的報表上方有分頁，可以直接切換。</li>
+      <li>有些報表看得到成本、毛利等資料，只開給需要的人，請勿外流。</li>
+    </ul>
+  </div>
+  <figure><img src="img/usage/reports_list_phone.webp" alt="報表清單" loading="lazy"><figcaption>報表清單（每個人看到的不同）</figcaption></figure>
+  <figure><img src="img/usage/report_query_phone.webp" alt="報表查詢條件" loading="lazy"><figcaption>查詢條件：我的常用條件、更新清單、查詢</figcaption></figure>
+</div>
+<figure class="wide"><img src="img/usage/report_result_pc.webp" alt="報表查詢結果" loading="lazy"><figcaption>查詢結果（電腦畫面）：條件收起來、下載 Excel、下方是結果。中間的紅字是示範環境沒有銷貨資料才出現的</figcaption></figure>
 </section>
 
 <section class="sec">
