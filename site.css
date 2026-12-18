@@ -42,3 +42,4 @@ th{white-space:nowrap}
 .box.ext{border-style:dashed}
 .down{text-align:center;color:var(--muted);font-size:14px;line-height:1.3}
 footer{margin-top:30px}
+.nw{white-space:nowrap}
