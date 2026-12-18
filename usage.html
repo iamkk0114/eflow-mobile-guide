@@ -11,7 +11,7 @@
 <main>
 
 <h1>使用說明</h1>
-<p>這一頁說明每個人都會用到的功能：看首頁、送出申請、簽核、公告與簽到、通知，以及業務日報、主管看日報與查報表。還沒註冊的話，請先看<a href="index.html">註冊與安裝</a>。</p>
+<p>這一頁說明每個人都會用到的功能：看首頁、送出申請、零用金申請、簽核、公告與簽到、通知，以及業務日報、主管看日報與查報表。還沒註冊的話，請先看<a href="index.html">註冊與安裝</a>。</p>
 <p class="muted">畫面是用虛構的人名與單據截的（例如「李業務」「吳財務」）。您看到的選單會依您的工作與權限不同，沒有出現的功能代表您用不到，不是壞掉。</p>
 
 <div class="toc"><strong>目錄</strong>
@@ -19,6 +19,7 @@
   <li><a href="#home">登入與首頁</a></li>
   <li><a href="#apply">送出申請</a></li>
   <li><a href="#mine">查看我的申請（退回、撤回、作廢）</a></li>
+  <li><a href="#petty">零用金申請單</a></li>
   <li><a href="#approve">簽核別人的單</a></li>
   <li><a href="#announce">公告與簽到文件</a></li>
   <li><a href="#notify">通知與通知設定</a></li>
@@ -36,7 +37,7 @@
       <li>登入後是<strong>首頁</strong>，最上面的「<strong>需要你處理</strong>」會列出您現在要做的事，例如「待我簽核」「待確認的文件」，數字點下去就到那一頁。</li>
       <li>首頁下方有「<strong>我要申請</strong>」的按鈕、「我最近的申請」和「最新公告」。</li>
       <li>手機畫面最下面有一排<strong>底部選單</strong>（例如：首頁、簽核、申請、公告、更多），紅色數字代表有幾件待處理。</li>
-      <li>右上角的 🔔 是<strong>通知</strong>，旁邊的名字可以登出。</li>
+      <li>右上角的 🔔 是<strong>通知</strong>。點旁邊<strong>自己的名字</strong>，可以到通知設定、通行密鑰、登出。</li>
     </ol>
   </div>
   <figure><img src="img/usage/login_phone.webp" alt="登入頁" loading="lazy"><figcaption>登入頁：按「登入」</figcaption></figure>
@@ -86,8 +87,34 @@
 </div>
 </section>
 
+<section class="sec" id="petty">
+<h2>4. 零用金申請單</h2>
+<p>零用金是您<strong>已經先墊付</strong>的費用：簽核完成後，帶發票或收據向撥款人領現金。系統會依您所屬的地區（北部、中部、南部）自動決定誰簽核、誰撥款，填單時不用選地區。</p>
+<div class="cols">
+  <div class="txt">
+    <table>
+      <tr><th>誰</th><th>做什麼</th></tr>
+      <tr><td class="nw">1. 申請人</td><td>填<strong>費用歸屬部門</strong>（記帳用，不影響誰簽核）、<strong>支出用途</strong>、<strong>金額</strong>，收據照片可以選擇附上，按<b class="k">送出簽核</b>。<br>送出後請把<strong>申請單號寫在紙本發票／收據上，一定要用鉛筆寫</strong>。</td></tr>
+      <tr><td class="nw">2. 主管</td><td>北部是申請人的直屬主管；中部、南部是負責中南部的主管。核准，或退回申請人。</td></tr>
+      <tr><td class="nw">3. 總經理</td><td>金額 5,000 元以上才有這一關（門檻由公司設定）。</td></tr>
+      <tr><td class="nw">4. 撥款人</td><td>北部、中部、南部各有負責的撥款人，核准後準備撥款。</td></tr>
+      <tr><td class="nw">5. 申請人</td><td>帶發票／收據找撥款人，交出單據、拿到現金後，在這張單按最後一關<b class="k">已收款簽收</b>，這張單就結案。</td></tr>
+    </table>
+    <ul>
+      <li>實際由誰簽，填單頁最上面的「簽核流程」會列出名字；少數人員的關卡另有設定，以畫面為準。</li>
+      <li>撥款人自己申請時，撥款那一關會自動略過，只要在領款後按一次「已收款簽收」。</li>
+      <li>任何一關退回，修改後會<strong>從第一關重新簽核</strong>。</li>
+      <li>按「已收款簽收」之前，會計人員發現內容有誤，可以<strong>解鎖並退回</strong>給申請人修改（會寫原因）；輪到簽收時申請人自己不能撤回。簽收後就不能再改。</li>
+      <li>中部、南部的撥款人會把收到的發票／收據彙整，寄回北部給會計銷帳（紙本作業，不在系統裡）。</li>
+    </ul>
+  </div>
+  <figure><img src="img/usage/petty_form_phone.webp" alt="零用金申請單填單畫面" loading="lazy"><figcaption>填單：最上面列出送出後依序由誰簽核（示範畫面，關卡名稱與簽核人依公司設定）</figcaption></figure>
+  <figure><img src="img/usage/petty_receipt_phone.webp" alt="零用金申請單已收款簽收" loading="lazy"><figcaption>前面都核准後，領到錢再按「已收款簽收」</figcaption></figure>
+</div>
+</section>
+
 <section class="sec" id="approve">
-<h2>4. 簽核別人的單</h2>
+<h2>5. 簽核別人的單</h2>
 <div class="cols">
   <div class="txt">
     <ol>
@@ -105,7 +132,7 @@
 </section>
 
 <section class="sec" id="announce">
-<h2>5. 公告與簽到文件</h2>
+<h2>6. 公告與簽到文件</h2>
 <div class="cols">
   <div class="txt">
     <ul>
@@ -120,7 +147,7 @@
 </section>
 
 <section class="sec" id="notify">
-<h2>6. 通知與通知設定</h2>
+<h2>7. 通知與通知設定</h2>
 <div class="cols">
   <div class="txt">
     <ul>
@@ -136,13 +163,13 @@
 </section>
 
 <section class="sec" id="pc">
-<h2>7. 在電腦上使用</h2>
+<h2>8. 在電腦上使用</h2>
 <p>電腦的功能和手機一樣，選單在畫面最上面（例如「首頁」「簽核▾」「公告」），有 ▾ 的點開還有更多項目。首頁的「待我簽核」在電腦上會直接列出單據，點單號就能簽。電腦怎麼登入請看<a href="index.html">註冊與安裝</a>的「💻 電腦 Chrome」分頁。</p>
 <figure class="wide"><img src="img/usage/home_pc.webp" alt="電腦首頁" loading="lazy"><figcaption>電腦的首頁：上方選單、需要你處理、待我簽核</figcaption></figure>
 </section>
 
 <section class="sec" id="daily">
-<h2>8. 業務日報</h2>
+<h2>9. 業務日報</h2>
 <p>業務每天出門、拜訪客戶、回家的紀錄都填在這裡，月底再用它申請油資、ETC、停車費。沒有「填寫業務日報」權限的人看不到這一節的功能。</p>
 <div class="soon">其他日報（司機、包裝、倉管）功能還在調整，之後再補。</div>
 
@@ -173,8 +200,10 @@
   <ul>
     <li>出門、到家各要一張里程表照片，會計核對油資時會看。</li>
     <li>請<strong>直接拍</strong>，或從相簿選<strong>手機自己拍的原始照片</strong>。截圖、LINE 傳來或修過的照片沒有拍攝時間，系統不收。</li>
+    <li>按「選相簿」後，從手機跳出的選單直接拍照也可以（10 分鐘內拍的都收），照片說明會寫「（相機）」。</li>
     <li>選好照片就會自動上傳，旁邊會顯示拍攝與上傳時間。拍攝日期和日報日期不同時會標紅色提醒，請確認沒有選錯照片。</li>
-    <li>要換照片就再拍或再選一張。</li>
+    <li>要換照片就再拍或再選一張。那一格已經有照片時，會先問「<strong>更換照片？</strong>」，避免按錯格把別張換掉。</li>
+    <li><strong>訊號不好也不用重拍</strong>：系統會自動重試上傳；真的傳不上去時，照片會先存在這支手機，畫面寫「照片先存在手機…」，這時可以先按儲存。網路恢復或下次打開日報會自動補傳，補好會顯示「已補傳」。請不要在補傳前登出或清除瀏覽器資料。</li>
   </ul>
 </div>
 
@@ -251,7 +280,7 @@
 </section>
 
 <section class="sec" id="reports">
-<h2>9. 日報總覽、報表</h2>
+<h2>10. 日報總覽、報表</h2>
 <p>這一節給主管與行政、會計同仁：看部屬的日報，以及查鼎新的報表。</p>
 
 <h3>主管：首頁與日報總覽</h3>
@@ -312,10 +341,12 @@
       <li>客戶、業務、分類等選項清單每天早上自動更新；鼎新剛新增的資料沒出現在選項裡，可以按<b class="k">更新清單</b>。</li>
       <li>同一組的報表上方有分頁，可以直接切換。</li>
       <li>有些報表看得到成本、毛利等資料，只開給需要的人，請勿外流。</li>
+      <li>查詢頁沒有「資料庫」選項。少數有權限用<strong>測試資料庫</strong>的人，點右上角<strong>自己的名字</strong>切換；切到測試資料庫時，每一頁最上面會有黃色提示，名字旁也會顯示資料庫名稱。讀每日資料的報表、日報、團隊看板、定期報表一律用正式資料，不受影響。用完請切回「（預設）」那一個。</li>
     </ul>
   </div>
   <figure><img src="img/usage/reports_list_phone.webp" alt="報表清單" loading="lazy"><figcaption>報表清單（每個人看到的不同）</figcaption></figure>
   <figure><img src="img/usage/report_query_phone.webp" alt="報表查詢條件" loading="lazy"><figcaption>查詢條件：我的常用條件、更新清單、查詢</figcaption></figure>
+  <figure><img src="img/usage/dbmenu_phone.webp" alt="點名字切換資料庫" loading="lazy"><figcaption>有權限的人點名字可以切換資料庫，切到測試資料庫時上方是黃色提示（資料庫名稱依公司設定）</figcaption></figure>
 </div>
 <figure class="wide"><img src="img/usage/report_result_pc.webp" alt="報表查詢結果" loading="lazy"><figcaption>查詢結果（電腦畫面）：條件收起來、下載 Excel、下方是結果。中間的紅字是示範環境沒有銷貨資料才出現的</figcaption></figure>
 </section>
