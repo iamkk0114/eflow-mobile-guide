@@ -22,6 +22,8 @@ figure{margin:8px 0;flex:0 1 300px;text-align:center}
 figure img{width:100%;max-width:300px;border:1px solid var(--line);border-radius:16px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
 figure.wide{flex:1 1 100%}
 figure.wide img{max-width:100%;border-radius:8px}
+figure.flow{margin:8px auto;max-width:460px}
+figure.flow img{max-width:100%;height:auto}
 figcaption{font-size:14px;color:var(--muted);margin-top:4px}
 b.k{background:var(--brand-l);border-radius:5px;padding:0 4px;font-weight:600}
 .tip{background:#eef5ff;border:1px solid #c9dcf7;border-radius:12px;padding:10px 14px;margin:10px 0}

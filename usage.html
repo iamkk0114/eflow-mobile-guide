@@ -11,7 +11,7 @@
 <main>
 
 <h1>使用說明</h1>
-<p>這一頁說明每個人都會用到的功能：看首頁、送出申請、零用金申請、簽核、公告與簽到、通知，以及業務日報、主管看日報與查報表。還沒註冊的話，請先看<a href="index.html">註冊與安裝</a>。</p>
+<p>這一頁說明每個人都會用到的功能：看首頁、送出申請、零用金申請、簽核、公告與簽到、通知，以及業務日報、司機日報、主管看日報與查報表。還沒註冊的話，請先看<a href="index.html">註冊與安裝</a>。</p>
 <p class="muted">畫面是用虛構的人名與單據截的（例如「李業務」「吳財務」）。您看到的選單會依您的工作與權限不同，沒有出現的功能代表您用不到，不是壞掉。</p>
 
 <div class="toc"><strong>目錄</strong>
@@ -25,6 +25,7 @@
   <li><a href="#notify">通知與通知設定</a></li>
   <li><a href="#pc">在電腦上使用</a></li>
   <li><a href="#daily">業務日報</a></li>
+  <li><a href="#driver">司機日報（流程圖）</a></li>
   <li><a href="#reports">日報總覽、報表（主管、行政）</a></li>
 </ol></div>
 
@@ -171,7 +172,7 @@
 <section class="sec" id="daily">
 <h2>9. 業務日報</h2>
 <p>業務每天出門、拜訪客戶、回家的紀錄都填在這裡，月底再用它申請油資、ETC、停車費。沒有「填寫業務日報」權限的人看不到這一節的功能。</p>
-<div class="soon">其他日報（司機、包裝、倉管）功能還在調整，之後再補。</div>
+<div class="soon">司機請看<a href="#driver">司機日報</a>。包裝、倉管日報功能還在調整，之後再補。</div>
 
 <h3>一天的流程</h3>
 <div class="cols">
@@ -279,8 +280,108 @@
 </div>
 </section>
 
+<section class="sec" id="driver">
+<h2>10. 司機日報</h2>
+<p>司機每天出車、到客戶、回廠的紀錄都填在這裡。按底部的<b class="k">日報</b>打開，照著畫面上的大按鈕一步一步按，時間會自動記。沒有「填寫司機日報」權限的人看不到這一節的功能。</p>
+
+<h3>簡明流程圖</h3>
+<figure class="flow"><img src="img/usage/driver_flow.png" width="1440" height="3064" alt="司機日報流程圖：掃單備貨（可以不做）、出車、到了點那一家客戶、送完按離開，還有別家就重複，都送完了按回廠；下方是常見情況的做法" loading="lazy"><figcaption><a href="img/usage/driver_flow.png" download="司機日報流程圖.png">下載圖檔</a>（可以傳 LINE 或列印）</figcaption></figure>
+
+<h3>① 掃單備貨（可以不做）</h3>
+<div class="cols">
+  <div class="txt">
+    <ol>
+      <li>按<b class="k">📦 掃單備貨</b>，再按藍色的 📷 按鈕，把銷貨單上的 QR Code 對準框框。可以一張接一張掃，全部掃好按<b class="k">掃完了</b>。第一次用時手機會問能不能使用相機，請按「允許」。</li>
+      <li>「<strong>商品總計</strong>」把所有單子的商品加在一起，照著備貨就好。</li>
+      <li>「<strong>每張單</strong>」看每一張單有哪些商品。不是這趟要送的，按<b class="k">🗑 刪除</b>。</li>
+    </ol>
+    <div class="tip">先掃好，到客戶那裡只要點一下，客戶、單號、金額都會自動帶入。沒時間先掃也可以，到了再掃。</div>
+    <p>今天要休假的話，按<b class="k">🏠 今天休假，沒有出門</b>就完成了。按錯可以取消。</p>
+  </div>
+  <figure><img src="img/usage/driver_start_phone.webp" alt="還沒出車的司機日報" loading="lazy"><figcaption>還沒出車：出車、休假、掃單備貨</figcaption></figure>
+  <figure><img src="img/usage/driver_sum_phone.webp" alt="商品總計" loading="lazy"><figcaption>商品總計：照著備貨</figcaption></figure>
+  <figure><img src="img/usage/driver_docs_phone.webp" alt="每張單的商品" loading="lazy"><figcaption>每張單：看商品，可以刪除</figcaption></figure>
+</div>
+
+<h3>② 出車</h3>
+<div class="cols">
+  <div class="txt">
+    <ol>
+      <li>按<b class="k">🚚 出車</b>。剛才掃過的單會自動帶過來，這裡也可以再掃。</li>
+      <li>確認<strong>車牌</strong>。有設定配車會自動帶出來，今天開別台就按「換車」。</li>
+      <li>填<strong>起始里程</strong>。畫面有寫「只打最後 3 碼就好」時，打 3 碼就可以。</li>
+      <li>拍<strong>起始里程</strong>和<strong>出車貨量</strong>的照片。貨量可以拍第 2 張，不拍也行。</li>
+      <li>按最下面的<b class="k">🚚 出車</b>，出車時間就記好了。</li>
+    </ol>
+  </div>
+  <figure><img src="img/usage/driver_go_phone.webp" alt="出車頁" loading="lazy"><figcaption>出車：單子、車牌、里程、照片</figcaption></figure>
+</div>
+
+<h3>③ 到客戶那裡、離開</h3>
+<div class="cols">
+  <div class="txt">
+    <ol>
+      <li>到了，在「<strong>到哪一家？</strong>」點那一家客戶，到達時間就記好了。</li>
+      <li>畫面會列出「<strong>這一家的貨</strong>」，照著點貨。</li>
+      <li>送完要走的時候，按<b class="k">👋 離開</b>，離開時間就記好了。</li>
+      <li>還有別家，就重複上面三步。</li>
+    </ol>
+    <ul>
+      <li><strong>沒有先掃單</strong>：按<b class="k">📍 到第 1 站</b>（第幾站會自動算），再掃銷貨單，或打字找客戶。</li>
+      <li><strong>客戶沒列出來</strong>：按<b class="k">📷 掃單或找其他客戶</b>。</li>
+      <li><strong>吃飯、加油</strong>：按<b class="k">🍱 吃飯</b>或<b class="k">⛽ 加油</b>，好了一樣按「離開」。</li>
+    </ul>
+    <div class="warn">「離開」請在要走的時候按。忘了按的話，到下一站或回廠時會問您上一站幾點離開。</div>
+  </div>
+  <figure><img src="img/usage/driver_where_phone.webp" alt="到哪一家" loading="lazy"><figcaption>到了：點那一家客戶</figcaption></figure>
+  <figure><img src="img/usage/driver_at_phone.webp" alt="到站後的畫面" loading="lazy"><figcaption>送完：按「離開」</figcaption></figure>
+</div>
+
+<h3>④ 回廠</h3>
+<div class="cols">
+  <div class="txt">
+    <ol>
+      <li>按<b class="k">🏁 回廠</b>。</li>
+      <li>填<strong>結束里程</strong>，拍結束里程照片。</li>
+      <li>按最下面的<b class="k">🏁 回廠</b>，這一趟就完成了。</li>
+    </ol>
+    <ul>
+      <li>單子沒送完也可以回廠，會留給<strong>今天的下一趟</strong>。留到隔天的話，隔天要重新掃。</li>
+      <li>今天再跑一趟，回廠後再按一次<b class="k">🚚 出車</b>。</li>
+    </ul>
+  </div>
+  <figure><img src="img/usage/driver_back_phone.webp" alt="回廠頁" loading="lazy"><figcaption>回廠：結束里程、照片</figcaption></figure>
+</div>
+
+<h3>要改的時候</h3>
+<div class="cols">
+  <div class="txt">
+    <table>
+      <tr><th>狀況</th><th>怎麼做</th></tr>
+      <tr><td>點錯客戶</td><td>按<b class="k">點錯了</b>，這一站會取消，單子退回「還沒送」。</td></tr>
+      <tr><td>有一張沒送到</td><td>按<b class="k">修改</b>，把那張單按 ✕，再按<b class="k">存好了</b>。金額會跟著扣掉，單子退回「還沒送」。</td></tr>
+      <tr><td>客戶不對</td><td>按<b class="k">修改</b>，在客戶旁邊按「換一家」。</td></tr>
+      <tr><td>塞車、車輛故障</td><td>按<b class="k">修改</b>，點選「異常」，需要的話寫備註。</td></tr>
+      <tr><td>已經離開才發現要改</td><td>在司機日報下方點那一趟，再點那一站。</td></tr>
+      <tr><td>送到了，但忘了點客戶</td><td>到<b class="k">📦 今天的單子</b>→「每張單」，按<b class="k">✓ 已送出</b>，再選<b class="k">📍 補記一站</b>。選「只標已送出」的話，不會算站數和配送金額。</td></tr>
+    </table>
+  </div>
+  <figure><img src="img/usage/driver_edit_phone.webp" alt="修改這一站" loading="lazy"><figcaption>修改：拿掉沒送到的單、換客戶、異常</figcaption></figure>
+  <figure><img src="img/usage/driver_ask_phone.webp" alt="補記一站" loading="lazy"><figcaption>忘了點客戶：按「已送出」再補記一站</figcaption></figure>
+</div>
+
+<h3>沒有網路、上鎖與提醒</h3>
+<ul>
+  <li><strong>沒有網路</strong>：當天開過「今天的單子」的話照樣打得開，也可以先掃單，有網路後會自動補上資料。「到站」「離開」要等有網路才能按。</li>
+  <li><strong>今天的單子只留當天</strong>：商品明細只存在這支手機，隔天會清掉。</li>
+  <li><strong>隔天中午 12 點上鎖</strong>：在那之前都可以補填、修改，之後要改請找直屬主管解鎖。</li>
+  <li><strong>沒填完會提醒</strong>：前一天有缺的，隔天早上會收到通知，請在中午前補好。</li>
+  <li><strong>月總表</strong>：在司機日報最下面，可以看整個月的紀錄。</li>
+</ul>
+</section>
+
 <section class="sec" id="reports">
-<h2>10. 日報總覽、報表</h2>
+<h2>11. 日報總覽、報表</h2>
 <p>這一節給主管與行政、會計同仁：看部屬的日報，以及查鼎新的報表。</p>
 
 <h3>主管：首頁與日報總覽</h3>
@@ -296,7 +397,7 @@
   <figure><img src="img/usage/mgr_home_phone.webp" alt="主管的首頁" loading="lazy"><figcaption>主管的首頁：昨天沒填幾人、各部門日報・今天</figcaption></figure>
   <figure><img src="img/usage/mgr_overview_phone.webp" alt="日報總覽" loading="lazy"><figcaption>日報總覽：誰填了、誰請假、誰沒填</figcaption></figure>
 </div>
-<div class="soon">目前只寫業務日報的部分。司機、包裝、倉管日報也會出現在日報總覽，那幾種日報還在調整，之後再補說明。</div>
+<div class="soon">目前只寫業務日報的部分。司機、包裝、倉管日報也會出現在日報總覽，之後再補說明。</div>
 
 <h3>業務主管：業務日報總覽與團隊看板</h3>
 <p>日報總覽的「<strong>看月總表 ›</strong>」會到<strong>業務日報總覽</strong>：一人一列，這個月的天數、里程、拜訪、成交、停車費、整天請假、沒填完整與上班日沒填的天數。點員工看那個人的月總表。</p>
