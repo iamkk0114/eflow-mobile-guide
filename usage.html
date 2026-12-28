@@ -11,7 +11,7 @@
 <main>
 
 <h1>使用說明</h1>
-<p>這一頁說明每個人都會用到的功能：看首頁、送出申請、零用金申請、簽核、公告與簽到、通知，以及業務日報、司機日報、主管看日報與查報表。還沒註冊的話，請先看<a href="index.html">註冊與安裝</a>。</p>
+<p>這一頁說明每個人都會用到的功能：看首頁、送出申請、零用金申請、簽核、公告與簽到、通知，以及業務日報、司機日報、包裝日報、主管看日報與查報表。還沒註冊的話，請先看<a href="index.html">註冊與安裝</a>。</p>
 <p class="muted">畫面是用虛構的人名與單據截的（例如「李業務」「吳財務」）。您看到的選單會依您的工作與權限不同，沒有出現的功能代表您用不到，不是壞掉。</p>
 
 <div class="toc"><strong>目錄</strong>
@@ -26,6 +26,7 @@
   <li><a href="#pc">在電腦上使用</a></li>
   <li><a href="#daily">業務日報</a></li>
   <li><a href="#driver">司機日報（流程圖）</a></li>
+  <li><a href="#packing">包裝日報（流程圖）</a></li>
   <li><a href="#reports">日報總覽、報表（主管、行政）</a></li>
 </ol></div>
 
@@ -173,7 +174,7 @@
 <section class="sec" id="daily">
 <h2>9. 業務日報</h2>
 <p>業務每天出門、拜訪客戶、回家的紀錄都填在這裡，月底再用它申請油資、ETC、停車費。沒有「填寫業務日報」權限的人看不到這一節的功能。</p>
-<div class="soon">司機請看<a href="#driver">司機日報</a>。包裝、倉管日報功能還在調整，之後再補。</div>
+<div class="soon">司機請看<a href="#driver">司機日報</a>，包裝人員請看<a href="#packing">包裝日報</a>。倉管日報之後再補。</div>
 
 <h3>一天的流程</h3>
 <div class="cols">
@@ -312,9 +313,9 @@
   <div class="txt">
     <ol>
       <li>按<b class="k">🚚 出車</b>。剛才掃過的單會自動帶過來，這裡也可以再掃。</li>
-      <li>確認<strong>車牌</strong>。有設定配車會自動帶出來，今天開別台就按「換車」。</li>
+      <li>確認<strong>車牌</strong>。有設定配車會自動帶出來，今天開別台就按「換車」；沒有自動帶出來就直接輸入車牌。</li>
       <li>填<strong>起始里程</strong>。畫面有寫「只打最後 3 碼就好」時，打 3 碼就可以。</li>
-      <li>拍<strong>起始里程</strong>和<strong>出車貨量</strong>的照片。貨量可以拍第 2 張，不拍也行。</li>
+      <li>拍<strong>起始里程</strong>和<strong>出車貨量</strong>的照片。貨量拍 1 張就可以，最多 2 張：拍完第 1 張，要的話再按<b class="k">📷 再拍 1 張</b>；或按<b class="k">選相簿</b>一次選 2 張。拍不好就按那一張的「重拍」或「刪除照片」。</li>
       <li>按最下面的<b class="k">🚚 出車</b>，出車時間就記好了。</li>
     </ol>
   </div>
@@ -384,8 +385,70 @@
 </ul>
 </section>
 
+<section class="sec" id="packing">
+<h2>11. 包裝日報</h2>
+<p>包裝人員每做一項工作就記一筆：開始時按一下，做完再按一下，時間會自動記。按底部的<b class="k">日報</b>打開。沒有「填寫包裝日報」權限的人看不到這一節的功能。</p>
+
+<h3>簡明流程圖</h3>
+<figure class="flow"><img src="img/usage/packing_flow.png" width="1440" height="2746" alt="包裝日報流程圖：按開始工作、點選在做什麼、按先存起來、做完按結束工作、填數量再按結束工作，還有工作就重複；下方是常見情況的做法" loading="lazy"><figcaption><a href="img/usage/packing_flow.png" download="包裝日報流程圖.png">下載圖檔</a>（可以傳 LINE 或列印）</figcaption></figure>
+
+<h3>① 開始工作</h3>
+<div class="cols">
+  <div class="txt">
+    <ol>
+      <li>按<b class="k">▶ 開始工作</b>，開始時間就記好了。</li>
+      <li>點選<strong>工作類型</strong>（選一個），再點<strong>工序</strong>和<strong>使用機器</strong>（可以選好幾個，沒有就不用點）。</li>
+      <li>選<strong>商品</strong>：打品號或品名的一部分，再點找到的商品；下面的「自訂商品」點一下就選好，再點一次取消。</li>
+      <li>按<b class="k">💾 先存起來，等一下再結束</b>，就可以去工作了。</li>
+    </ol>
+    <div class="warn">剛開始做的時候，請按「先存起來」，不要按上面的「結束工作」。</div>
+    <p>一筆只記一個商品。商品、數量、備註沒有的話空著，一樣可以存。</p>
+  </div>
+  <figure><img src="img/usage/packing_start_phone.webp" alt="還沒開始工作的包裝日報" loading="lazy"><figcaption>按「開始工作」</figcaption></figure>
+  <figure><img src="img/usage/packing_pick_phone.webp" alt="點選工作類型、工序、機器、商品" loading="lazy"><figcaption>點選在做什麼，再按「先存起來」</figcaption></figure>
+</div>
+
+<h3>② 做完了，結束工作</h3>
+<div class="cols">
+  <div class="txt">
+    <ol>
+      <li>回到包裝日報，按最上面的<b class="k">✅ 結束工作</b>。</li>
+      <li>填<strong>數量</strong>。</li>
+      <li>再按下面的<b class="k">✅ 結束工作</b>，結束時間就記好了。</li>
+      <li>還有別的工作，就再按<b class="k">▶ 開始工作</b>。</li>
+    </ol>
+    <div class="tip"><strong>中午休息不用按。</strong>12:30～13:30 會自動從工時扣掉。例如 10:20 做到 14:20，工時是 3 小時。</div>
+  </div>
+  <figure><img src="img/usage/packing_doing_phone.webp" alt="工作進行中" loading="lazy"><figcaption>工作進行中：做完按「結束工作」</figcaption></figure>
+  <figure><img src="img/usage/packing_finish_phone.webp" alt="填數量後結束工作" loading="lazy"><figcaption>填數量，再按一次「結束工作」</figcaption></figure>
+  <figure><img src="img/usage/packing_day_phone.webp" alt="今天填好的工作" loading="lazy"><figcaption>填好的工作都列在下面</figcaption></figure>
+</div>
+
+<h3>忘了按、填錯了</h3>
+<div class="cols">
+  <div class="txt">
+    <table>
+      <tr><th>狀況</th><th>怎麼做</th></tr>
+      <tr><td>今天忘了按結束</td><td>按<b class="k">✅ 結束工作</b>進去，在「結束」選做完的時間，再按下面的「結束工作」。</td></tr>
+      <tr><td>隔天才發現沒按結束</td><td>按日期旁的 ‹ 回前一天，按<b class="k">🕐 補結束時間</b>，選時間後儲存。</td></tr>
+      <tr><td>忘了按開始</td><td>一樣按<b class="k">▶ 開始工作</b>，再把「開始」改成真正開始的時間。</td></tr>
+      <tr><td>上一筆沒結束，就按了「開始下一筆工作」</td><td>畫面會問上一筆幾點結束，選好時間再繼續。</td></tr>
+      <tr><td>填錯了</td><td>在包裝日報下面點那一筆，改好再儲存。整筆不要的話，按<b class="k">🗑 刪除這一筆</b>，刪了救不回來。</td></tr>
+      <tr><td>今天請假</td><td>還沒開始工作前，按<b class="k">🏠 今天請假</b>。按錯可以取消。</td></tr>
+    </table>
+    <ul>
+      <li><strong>隔天中午 12 點上鎖</strong>：在那之前都可以補填、修改（按日期旁的 ‹ 回到那一天，按<b class="k">＋ 補一筆工作</b>），之後要改請找直屬主管解鎖。</li>
+      <li><strong>沒填完會提醒</strong>：前一天有缺的，隔天早上會收到通知，請在中午前補好。</li>
+      <li><strong>月總表</strong>：在包裝日報最下面，可以看整個月的紀錄。</li>
+    </ul>
+  </div>
+  <figure><img src="img/usage/packing_forgot_phone.webp" alt="昨天忘了按結束" loading="lazy"><figcaption>隔天回到前一天：按「補結束時間」</figcaption></figure>
+  <figure><img src="img/usage/packing_end_phone.webp" alt="補結束時間" loading="lazy"><figcaption>選結束時間，按「儲存」</figcaption></figure>
+</div>
+</section>
+
 <section class="sec" id="reports">
-<h2>11. 日報總覽、報表</h2>
+<h2>12. 日報總覽、報表</h2>
 <p>這一節給主管與行政、會計同仁：看部屬的日報，以及查鼎新的報表。</p>
 
 <h3>主管：首頁與日報總覽</h3>
