@@ -11,7 +11,7 @@
 <main>
 
 <h1>使用說明</h1>
-<p>這一頁說明每個人都會用到的功能：看首頁、送出申請、零用金申請、簽核、公告與簽到、通知，以及業務日報、司機日報、包裝日報、主管看日報與查報表。還沒註冊的話，請先看<a href="index.html">註冊與安裝</a>。</p>
+<p>這一頁說明每個人都會用到的功能：看首頁、送出申請、零用金申請、簽核、公告與簽到、通知，以及業務日報、司機日報、包裝日報、主管看日報、查報表與品牌銷售比較。還沒註冊的話，請先看<a href="index.html">註冊與安裝</a>。</p>
 <p class="muted">畫面是用虛構的人名與單據截的（例如「李業務」「吳財務」）。您看到的選單會依您的工作與權限不同，沒有出現的功能代表您用不到，不是壞掉。</p>
 
 <div class="toc"><strong>目錄</strong>
@@ -28,6 +28,7 @@
   <li><a href="#driver">司機日報（流程圖）</a></li>
   <li><a href="#packing">包裝日報（流程圖）</a></li>
   <li><a href="#reports">日報總覽、報表（主管、行政）</a></li>
+  <li><a href="#brand">品牌銷售比較（報表）</a></li>
 </ol></div>
 
 <section class="sec" id="home">
@@ -518,6 +519,51 @@
   <figure><img src="img/usage/dbmenu_phone.webp" alt="點名字切換資料庫" loading="lazy"><figcaption>有權限的人點名字可以切換資料庫，切到測試資料庫時上方是黃色提示（資料庫名稱依公司設定）</figcaption></figure>
 </div>
 <figure class="wide"><img src="img/usage/report_result_pc.webp" alt="報表查詢結果" loading="lazy"><figcaption>查詢結果（電腦畫面）：條件收起來、下載 Excel、下方是結果。中間的紅字是示範環境沒有銷貨資料才出現的</figcaption></figure>
+</section>
+
+<section class="sec" id="brand">
+<h2>13. 品牌銷售比較</h2>
+<p>看各 PM、各品牌、各部門賣了多少，也可以和去年或上一期比。沒有這張報表權限的人看不到。</p>
+
+<h3>三步驟</h3>
+<ol>
+  <li>打開<b class="k">報表</b>，點<strong>品牌銷售比較</strong>。</li>
+  <li>選<strong>呈現方式</strong>，勾要看的期間（結帳月、本季、本年，可以複選）。結帳月空白就是昨天的月份；要看別的月份，填 115/11 這種寫法。</li>
+  <li>按<b class="k">查詢</b>。要存檔就按<b class="k">下載 Excel</b>。</li>
+</ol>
+
+<h3>選哪一種呈現方式</h3>
+<table>
+  <tr><th>想知道什麼</th><th>選這個</th><th>會看到</th></tr>
+  <tr><td>今天賣多少、這個月累計多少</td><td><strong>摘要含今天</strong></td><td>今天和結帳月的總金額，部門、PM、品牌的長條圖，品牌 × 部門的表格</td></tr>
+  <tr><td>比去年好還是差、達成率多少</td><td><strong>完整比較</strong></td><td>差額與成長率、年度目標達成率、各品牌第一名業務員和客戶、熱賣商品、各品牌前 10 名客戶</td></tr>
+</table>
+
+<h3>摘要含今天</h3>
+<ul>
+  <li>最上面是今天（寫到幾點幾分）和結帳月的總金額。</li>
+  <li>長條圖左邊是今天，右邊是結帳月。兩邊各自比長短，不能互相比。</li>
+  <li>表格上方可以切換結帳月和今天，底色越深金額越大。</li>
+  <li>今天還沒確認的單不算，會在圖下寫張數和金額。</li>
+</ul>
+<div class="cols">
+  <figure><img src="img/usage/brand_summary_phone.webp" alt="摘要含今天：今天與結帳月的總金額、部門、PM、品牌長條圖" loading="lazy"><figcaption>左邊今天，右邊結帳月（品牌與數字是虛構的）</figcaption></figure>
+  <figure><img src="img/usage/brand_table_phone.webp" alt="品牌乘部門的表格，上方可以切換結帳月與今天" loading="lazy"><figcaption>表格可以切換，手機可以左右滑</figcaption></figure>
+</div>
+
+<h3>完整比較</h3>
+<p>點<strong>品牌名稱</strong>，會列出這個品牌各分類的小計。勾<strong>拆部門</strong>，每個品牌會再分部門。</p>
+<figure class="wide"><img src="img/usage/brand_full_pc.webp" alt="完整比較：各品牌本期、比較期、差額、成長率、占比" loading="lazy"><figcaption>完整比較（電腦畫面，品牌與數字是虛構的）</figcaption></figure>
+
+<h3>看數字前要知道</h3>
+<ul>
+  <li><strong>資料到什麼時候</strong>：「摘要含今天」算到按下查詢的那一刻，「完整比較」算到昨天。</li>
+  <li><strong>月份是結帳月</strong>：每個部門依自己的結算日切。已經結帳的部門，之後的單算下個月，畫面會寫明。</li>
+  <li><strong>比較期是完整的期間</strong>：這個月還沒過完時，是拿目前累計和去年整個月比，成長率會偏低。</li>
+  <li><strong>金額</strong>：已確認的銷貨減銷退，含稅。回饋金和銷折預設不算；要算進去，打開「排除品號」取消勾選。</li>
+  <li><strong>「其他」</strong>：還沒有歸到品牌的商品分類。</li>
+</ul>
+<div class="warn">報表內容是公司機密，請不要外傳。</div>
 </section>
 
 <section class="sec">
