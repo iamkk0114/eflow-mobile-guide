@@ -11,7 +11,7 @@
 <main>
 
 <h1>使用說明</h1>
-<p>這一頁說明每個人都會用到的功能：看首頁、送出申請、零用金申請、簽核、公告與簽到、通知，以及業務日報、司機日報、包裝日報、主管看日報、查報表與品牌銷售比較。還沒註冊的話，請先看<a href="index.html">註冊與安裝</a>。</p>
+<p>這一頁說明每個人都會用到的功能：看首頁、送出申請、零用金申請、簽核、公告與簽到、通知，以及業務日報、交通費補助申請、司機日報、包裝日報、主管看日報、查報表與品牌銷售比較。還沒註冊的話，請先看<a href="index.html">註冊與安裝</a>。</p>
 <p class="muted">畫面是用虛構的人名與單據截的（例如「李業務」「吳財務」）。您看到的選單會依您的工作與權限不同，沒有出現的功能代表您用不到，不是壞掉。</p>
 
 <div class="toc"><strong>目錄</strong>
@@ -25,6 +25,7 @@
   <li><a href="#notify">通知與通知設定</a></li>
   <li><a href="#pc">在電腦上使用</a></li>
   <li><a href="#daily">業務日報</a></li>
+  <li><a href="#claim">交通費補助申請單（流程圖）</a></li>
   <li><a href="#driver">司機日報（流程圖）</a></li>
   <li><a href="#packing">包裝日報（流程圖）</a></li>
   <li><a href="#reports">日報總覽、報表（主管、行政）</a></li>
@@ -174,7 +175,7 @@
 
 <section class="sec" id="daily">
 <h2>9. 業務日報</h2>
-<p>業務每天出門、拜訪客戶、回家的紀錄都填在這裡，月底再用它申請油資、ETC、停車費。沒有「填寫業務日報」權限的人看不到這一節的功能。</p>
+<p>業務每天出門、拜訪客戶、回家的紀錄都填在這裡，月底再用它<a href="#claim">申請交通費補助</a>。沒有「填寫業務日報」權限的人看不到這一節的功能。</p>
 <div class="soon">司機請看<a href="#driver">司機日報</a>，包裝人員請看<a href="#packing">包裝日報</a>。倉管日報之後再補。</div>
 
 <h3>一天的流程</h3>
@@ -267,27 +268,86 @@
   <figure><img src="img/usage/daily_clients_phone.webp" alt="我的客戶" loading="lazy"><figcaption>我的客戶：有標記的排在前面</figcaption></figure>
 </div>
 
-<h3>月底：申請油資、ETC、停車費</h3>
+<h3>月底：申請交通費補助</h3>
+<p>油資、停車費會從日報自動帶入，每個月申請一次。做法請看下一節<a href="#claim">交通費補助申請單</a>。</p>
+</section>
+
+<section class="sec" id="claim">
+<h2>10. 交通費補助申請單</h2>
+<p>業務每個月申請一次油資、ETC、停車費，就是原本的「油資、ETC、停車費申請單」。油資和停車費從<a href="#daily">業務日報</a>自動帶入，您只要選月份、填 ETC。</p>
+
+<h3>簡明流程圖</h3>
+<figure class="flow"><img src="img/usage/claim_flow.png" width="1440" height="3346" alt="交通費補助申請單流程圖：先看月總表、填申請單、送出簽核、主管會計總經理依序簽核、完成；被退回就改好再送；下方是金額怎麼算和常見情況的做法" loading="lazy"><figcaption><a href="img/usage/claim_flow.png" download="交通費補助申請單流程圖.png">下載圖檔</a>（可以傳 LINE 或列印）</figcaption></figure>
+
+<h3>① 先看月總表</h3>
 <div class="cols">
   <div class="txt">
     <ol>
-      <li>先到<strong>月總表</strong>確認每天都填了出門與到家里程（有缺的日子系統不讓送出，會列出是哪幾天）。</li>
-      <li>從首頁的「我要申請」（底部有<b class="k">申請</b>的話也可以按它，或到「更多」），選「<strong>油資、ETC、停車費申請單</strong>」（名稱可能依公司設定不同；沒看到的話點「全部…種申請單」）。</li>
-      <li>選<strong>申請月份</strong>（預設是上個月），填這個月的 <strong>ETC 總額</strong>，按<b class="k">送出簽核</b>。每天的里程、油資與停車費會從日報自動帶入。</li>
+      <li>按底部的<b class="k">日報</b>，再點最下面的<b class="k">月總表</b>。要看上個月就按「‹ 上個月」。</li>
+      <li>看有沒有黃色提醒。有的話，點上面的日期就能過去補。</li>
+      <li>核對里程和停車費。表上的金額是試算，不含 ETC。</li>
     </ol>
+    <table>
+      <tr><th>黃色提醒</th><th>會怎樣</th></tr>
+      <tr><td>還沒填出門或到家里程</td><td><strong>不能送出</strong>，一定要先補。</td></tr>
+      <tr><td>上班日沒有日報</td><td>可以送出，但<strong>那天沒有油資</strong>。</td></tr>
+      <tr><td>還沒填完整</td><td>點進去看缺什麼。缺的不是出門、到家里程，就可以送出。</td></tr>
+    </table>
+    <div class="warn">日報到隔天中午 12 點就上鎖。之後只有<strong>停車費</strong>還能自己改，里程和交通工具要請<strong>直屬主管</strong>先解鎖那一天。</div>
+  </div>
+  <figure><img src="img/usage/claim_month_phone.webp" alt="業務日報月總表，黃色提醒列出缺里程的日子" loading="lazy"><figcaption>月總表：黃色提醒上的日期可以點</figcaption></figure>
+</div>
+
+<h3>② 填申請單、送出</h3>
+<div class="cols">
+  <div class="txt">
+    <ol>
+      <li>按底部的<b class="k">申請</b>（底部沒有的話按首頁的「我要申請」，或到「更多」），選<strong>交通費補助申請單</strong>。沒看到的話，點「全部…種申請單」。</li>
+      <li>看<strong>申請月份</strong>對不對，預設是上個月。</li>
+      <li>填這個月的 <strong>ETC 總額</strong>。沒有用 ETC 就空著。</li>
+      <li>按<b class="k">送出簽核</b>。</li>
+      <li>把<strong>收據紙本交給會計</strong>。這張單不用附照片。</li>
+    </ol>
+    <div class="tip">同一個月只能有一張申請單。那個月沒有日報，也可以只申請 ETC。</div>
+    <p><strong>出現紅字「已存成草稿，但還不能送出」</strong>：照紅字寫的日期把里程補好，再到「我的申請」打開下方的草稿，按「送出簽核」。ETC 不用重填。</p>
+  </div>
+  <figure><img src="img/usage/daily_claim_phone.webp" alt="交通費補助申請單填單畫面" loading="lazy"><figcaption>只要選月份、填 ETC</figcaption></figure>
+  <figure><img src="img/usage/claim_missing_phone.webp" alt="缺里程時不能送出的紅字" loading="lazy"><figcaption>缺里程時，紅字會寫是哪幾天</figcaption></figure>
+</div>
+
+<h3>③ 送出以後</h3>
+<div class="cols">
+  <div class="txt">
+    <p>依序由<strong>直屬主管、會計、總經理</strong>簽核（依公司設定，以填單頁最上面列的為準）。全部核准後您會收到通知。</p>
+    <p>單子上會列出金額怎麼來的：</p>
+    <table>
+      <tr><td class="nw">油資</td><td>整個月的公里 × 每公里補助，四捨五入到元。汽車、機車分開算。</td></tr>
+      <tr><td class="nw">停車費</td><td>日報每一筆拜訪填的停車費加起來。</td></tr>
+      <tr><td class="nw">ETC</td><td>您填的總額。</td></tr>
+    </table>
+    <p>例如汽車 1,218 公里 × 6 元 ＝ 7,308 元，加停車費 160 元、ETC 426 元，合計 7,894 元（示範數字）。</p>
     <ul>
-      <li>送出後，<strong>那個月的日報就不能再改</strong>。被退回或自己撤回之後可以改，改完再送。</li>
-      <li>核准後那個月就關帳，只能查詢。</li>
-      <li>里程照片有問題的日子（例如拍攝日期不是那一天、少了照片），會在單據上標出來給簽核的人看。只提醒，不會擋送出。</li>
-      <li>收據照舊交紙本給會計。</li>
+      <li>送出後，<strong>那個月的日報就鎖住</strong>，金額也固定了。</li>
+      <li>黃色的「里程照片需要確認」是提醒簽核的人看照片，例如拍攝日期不是那一天。不會擋簽核，也不影響金額。</li>
     </ul>
   </div>
-  <figure><img src="img/usage/daily_claim_phone.webp" alt="油資、ETC、停車費申請單" loading="lazy"><figcaption>申請單只要選月份、填 ETC</figcaption></figure>
+  <figure><img src="img/usage/claim_detail_phone.webp" alt="送出後的交通費補助申請單" loading="lazy"><figcaption>送出後：油資、停車費已經帶入</figcaption></figure>
 </div>
+
+<h3>要改的時候</h3>
+<table>
+  <tr><th>狀況</th><th>怎麼做</th></tr>
+  <tr><td>還在簽核中，發現填錯</td><td>打開那張單按<b class="k">撤回</b>，改好再送。</td></tr>
+  <tr><td>被退回</td><td>看退回的原因，改好後按<b class="k">修改並重新送出</b>，再按<b class="k">送出簽核</b>。</td></tr>
+  <tr><td>錯的是里程或交通工具</td><td>先撤回（或被退回），請直屬主管解鎖那一天，改好日報再送。金額會重新計算。</td></tr>
+  <tr><td>錯的是停車費</td><td>先撤回（或被退回），自己到日報點那一筆拜訪改，再送。不用請主管解鎖。</td></tr>
+  <tr><td>已經核准了</td><td>不能自己改。請財務經理作廢這張單，那個月就可以重新申請。</td></tr>
+</table>
+<p>重新送出後，都會<strong>從第一關重新簽核</strong>。</p>
 </section>
 
 <section class="sec" id="driver">
-<h2>10. 司機日報</h2>
+<h2>11. 司機日報</h2>
 <p>司機每天出車、到客戶、回廠的紀錄都填在這裡。按底部的<b class="k">日報</b>打開，照著畫面上的大按鈕一步一步按，時間會自動記。沒有「填寫司機日報」權限的人看不到這一節的功能。</p>
 
 <h3>簡明流程圖</h3>
@@ -422,7 +482,7 @@
 </section>
 
 <section class="sec" id="packing">
-<h2>11. 包裝日報</h2>
+<h2>12. 包裝日報</h2>
 <p>包裝人員每做一項工作就記一筆：開始時按一下，做完再按一下，時間會自動記。按底部的<b class="k">日報</b>打開。沒有「填寫包裝日報」權限的人看不到這一節的功能。</p>
 
 <h3>簡明流程圖</h3>
@@ -484,7 +544,7 @@
 </section>
 
 <section class="sec" id="reports">
-<h2>12. 日報總覽、報表</h2>
+<h2>13. 日報總覽、報表</h2>
 <p>這一節給主管與行政、會計同仁：看部屬的日報，以及查鼎新的報表。</p>
 
 <h3>主管：首頁與日報總覽</h3>
@@ -524,7 +584,7 @@
       <li>解鎖<strong>不會自動鎖回去</strong>。業務改完後，請回到同一天按<b class="k">重新上鎖</b>。團隊看板上方會列出還在解鎖中的日報，提醒您上鎖。</li>
     </ol>
     <p>每次解鎖、上鎖的人和時間都會記在那天的日報上。</p>
-    <div class="warn">業務已經送出那個月的油資、ETC、停車費申請單時，不會出現解鎖按鈕，那個月整個不能改。要改請業務先撤回申請單（或被退回）；已核准的要由公司指定的財務人員作廢申請單後才能改。</div>
+    <div class="warn">業務已經送出那個月的交通費補助申請單時，不會出現解鎖按鈕，那個月整個不能改。要改請業務先撤回申請單（或被退回）；已核准的要由公司指定的財務人員作廢申請單後才能改。</div>
   </div>
   <figure><img src="img/usage/mgr_unlock_phone.webp" alt="解鎖日報" loading="lazy"><figcaption>主管看到的鎖住日報：「解鎖這天的日報」</figcaption></figure>
 </div>
@@ -557,7 +617,7 @@
 </section>
 
 <section class="sec" id="brand">
-<h2>13. 品牌銷售比較</h2>
+<h2>14. 品牌銷售比較</h2>
 <p>看各 PM、各品牌、各部門賣了多少，也可以和去年或上一期比。沒有這張報表權限的人看不到。</p>
 
 <h3>三步驟</h3>
