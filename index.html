@@ -149,6 +149,10 @@ footer{margin-top:30px}
 .sitenav a{white-space:nowrap;padding:8px 12px;border-radius:10px;text-decoration:none;color:#1f2430;font-weight:600}
 .sitenav a.on{background:#fdf1e1;color:#a85f00}
 .sitenav ~ main .tabbar{top:52px}
+.video{text-align:center}
+.vframe{position:relative;width:100%;aspect-ratio:16/9;margin:8px auto;border-radius:12px;overflow:hidden;background:#1b1d22}
+.vframe.tall{max-width:300px;aspect-ratio:9/16}
+.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 </style>
 </head>
 <body>
@@ -183,6 +187,12 @@ footer{margin-top:30px}
 
 <!-- ============================================================ 安卓 -->
 <section class="panel" id="android">
+
+<div class="box video">
+  <h3>🎬 安卓手機註冊教學影片（1 分 20 秒，沒有聲音）</h3>
+  <div class="vframe tall"><iframe src="https://www.youtube-nocookie.com/embed/XpQ8bvjYi10?rel=0" title="安卓手機註冊教學影片" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+  <p class="muted">不能播放時，請<a href="https://youtu.be/XpQ8bvjYi10" target="_blank" rel="noopener">在 YouTube 開啟</a>。文字步驟在下面。</p>
+</div>
 
 <div class="step">
   <div class="head"><span class="num">1</span><h2>收到連結與驗證碼</h2></div>
@@ -426,6 +436,12 @@ footer{margin-top:30px}
 
 <!-- ============================================================ iPhone -->
 <section class="panel" id="iphone">
+
+<div class="box video">
+  <h3>🎬 iPhone 註冊教學影片（1 分 24 秒，沒有聲音）</h3>
+  <div class="vframe tall"><iframe src="https://www.youtube-nocookie.com/embed/sHJl5JeaVeQ?rel=0" title="iPhone 註冊教學影片" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+  <p class="muted">不能播放時，請<a href="https://youtu.be/sHJl5JeaVeQ" target="_blank" rel="noopener">在 YouTube 開啟</a>。文字步驟在下面。</p>
+</div>
 
 <div class="step">
   <div class="head"><span class="num">1</span><h2>收到連結與驗證碼</h2></div>
@@ -673,6 +689,12 @@ footer{margin-top:30px}
 <!-- ============================================================ 電腦 Chrome -->
 <section class="panel" id="pc">
 
+<div class="box video">
+  <h3>🎬 電腦 Chrome 登入教學影片（1 分 18 秒，沒有聲音）</h3>
+  <div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/HJ_3bmCUzdw?rel=0" title="電腦 Chrome 登入教學影片" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+  <p class="muted">不能播放時，請<a href="https://youtu.be/HJ_3bmCUzdw" target="_blank" rel="noopener">在 YouTube 開啟</a>。文字步驟在下面。</p>
+</div>
+
 <div class="tip">電腦建議用 <strong>Chrome</strong>，並更新到最新版（右上角 <kbd>⋮</kbd> →「說明」→「關於 Google Chrome」會自動更新）。太舊的 Chrome 不能把通行密鑰存進 Google 帳號。</div>
 <p>最簡單的做法是讓電腦的 Chrome 和手機<strong>用同一個 Google 帳號同步密碼</strong>：安卓手機註冊好的通行密鑰會自動出現在電腦上，用一組 <strong>6 位數 PIN 碼</strong>確認就能登入，不需要藍牙、也不用再註冊一次。</p>
 
@@ -744,8 +766,9 @@ footer{margin-top:30px}
 </div>
 
 <div class="step">
-  <div class="head"><span class="num">?</span><h2>手機是 iPhone，或電腦沒有出現通行密鑰</h2></div>
-  <p>iPhone 的通行密鑰存在 iCloud，不會同步到 Windows 的 Chrome（用 Mac 的人登入同一個 Apple 帳號就可以直接用）。這時有兩個做法：</p>
+  <div class="head"><span class="num">?</span><h2>沒裝過手機、手機是 iPhone，或電腦沒有出現通行密鑰</h2></div>
+  <p><strong>沒有在手機上註冊過</strong>，也可以直接在電腦上註冊，請用下面第 1 個做法。</p>
+  <p>iPhone 的通行密鑰存在 iCloud，不會同步到 Windows 的 Chrome（用 Mac 的人登入同一個 Apple 帳號就可以直接用）。電腦上找不到通行密鑰時，有兩個做法：</p>
   <ol>
     <li><strong>請管理員發一個註冊連結，在電腦上註冊</strong>（建議）：把連結複製貼到電腦的 Chrome，輸入驗證碼後按<b class="k">建立通行密鑰</b>。Chrome 問要存在哪裡時，選 <strong>Google 密碼管理工具</strong>，用 6 位數 PIN 碼確認。存進 Google 帳號後，換電腦也能用。</li>
     <li><strong>用手機掃 QR 碼</strong>（備案）：登入頁按<b class="k">登入</b>，選「使用其他裝置」或「使用手機」，用已註冊的手機掃畫面上的 QR 碼。電腦和手機都要開藍牙，<strong>桌機常常沒有藍牙，可能用不了</strong>。登入後 10 分鐘內，到右上角「通行密鑰」頁按「在這台裝置新增通行密鑰」。</li>
@@ -841,7 +864,7 @@ footer{margin-top:30px}
   <p>可以，步驟請看上方的「💻 電腦 Chrome」分頁。重點：</p>
   <ul>
     <li>電腦的 Chrome 登入跟手機同一個 Google 帳號並開啟「密碼」同步，安卓手機註冊的通行密鑰就會出現在電腦上，用 6 位數 PIN 碼確認。</li>
-    <li>手機是 iPhone：請管理員發一個註冊連結，在電腦上註冊。</li>
+    <li>沒有在手機上註冊過，或手機是 iPhone：請管理員發一個註冊連結，在電腦上註冊。</li>
     <li>掃 QR 碼是備案，電腦和手機都要開藍牙，桌機常常沒有藍牙。</li>
     <li>電腦請直接開正式網址 <strong>https://junbai.cc</strong>（建議加到書籤），不要用註冊連結進入：註冊連結只能用一次，用過再開會出現「註冊連結無效或已過期」。</li>
   </ul>
