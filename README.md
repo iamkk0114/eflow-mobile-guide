@@ -4,7 +4,7 @@
 
 | 頁面 | 檔案 | 原始檔 |
 |---|---|---|
-| 註冊與安裝（安卓、iPhone、電腦 Chrome） | `index.html` | eflow repo 的 `docs/mobile-enroll-guide.html`，用 `tools/sync_from_eflow.py` 轉過來（換成正式網址、加上方選單）。**不要直接改 index.html**，改 eflow 那份再同步。 |
+| 註冊與安裝（安卓、iPhone、電腦 Chrome） | `index.html` | eflow repo 的 `docs/mobile-enroll-guide.html`，用 `tools/sync_from_eflow.py` 轉過來（換成正式網址、加上方選單與三段教學影片）。**不要直接改 index.html**，改 eflow 那份再同步。 |
 | 使用說明 | `usage.html`、`img/usage/` | 只在這裡。截圖用 eflow 的測試資料（虛構名單）跑出來的。 |
 | 系統架構（給同仁看的簡化版） | `architecture.html` | 只在這裡。不放內網 IP、主機名稱、路徑、帳號等內部資訊。 |
 
