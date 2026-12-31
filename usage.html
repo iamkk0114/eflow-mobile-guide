@@ -11,7 +11,7 @@
 <main>
 
 <h1>使用說明</h1>
-<p>這一頁說明每個人都會用到的功能：看首頁、送出申請、零用金申請、簽核、公告與簽到、通知，以及業務日報、交通費補助申請、司機日報、包裝日報、主管看日報、查報表與品牌銷售比較。還沒註冊的話，請先看<a href="index.html">註冊與安裝</a>。</p>
+<p>這一頁說明每個人都會用到的功能：看首頁、送出申請、零用金申請、簽核、公告與簽到、通知，以及業務日報、交通費補助申請、司機日報、包裝日報、主管看日報、查報表、品牌銷售比較與產品資料補充。還沒註冊的話，請先看<a href="index.html">註冊與安裝</a>。</p>
 <p class="muted">畫面是用虛構的人名與單據截的（例如「李業務」「吳財務」）。您看到的選單會依您的工作與權限不同，沒有出現的功能代表您用不到，不是壞掉。</p>
 
 <div class="toc"><strong>目錄</strong>
@@ -30,6 +30,7 @@
   <li><a href="#packing">包裝日報（流程圖）</a></li>
   <li><a href="#reports">日報總覽、報表（主管、行政）</a></li>
   <li><a href="#brand">品牌銷售比較（報表）</a></li>
+  <li><a href="#product">產品資料補充（流程圖）</a></li>
 </ol></div>
 
 <section class="sec" id="home">
@@ -659,6 +660,92 @@
   <li><strong>「其他」</strong>：還沒有歸到品牌的商品分類。</li>
 </ul>
 <div class="warn">報表內容是公司機密，請不要外傳。</div>
+</section>
+
+<section class="sec" id="product">
+<h2>15. 產品資料補充</h2>
+<p>補鼎新沒有的產品資料，例如商品介紹、套圖連結、產地。品號、品名、售價等鼎新的資料會自動帶入，這裡不能改。這一節給有「產品資料維護」權限的人，<strong>請用電腦操作</strong>。</p>
+
+<h3>簡明流程圖</h3>
+<figure class="flow"><img src="img/usage/product_flow.png" width="1720" height="3608" alt="產品資料補充流程圖：打開產品資料報表、找出要補的品號，再選畫面上直接改或用 Excel 改，兩種做法都要先預覽再確認；下方是用 Excel 要小心的事和常見情況的做法" loading="lazy"><figcaption><a href="img/usage/product_flow.png" download="產品資料補充流程圖.png">下載圖檔</a>（可以傳 LINE 或列印）</figcaption></figure>
+
+<h3>選哪一種做法</h3>
+<table>
+  <tr><th>情況</th><th>做法</th></tr>
+  <tr><td>改幾格、補幾個品號</td><td><a href="#product-web">畫面上直接改</a></td></tr>
+  <tr><td>一次補很多品號</td><td><a href="#product-excel">用 Excel 改</a></td></tr>
+  <tr><td>要新增、改名或刪除欄位</td><td>只能用 Excel，看<a href="#product-field">要增減欄位的時候</a></td></tr>
+</table>
+
+<h3>① 找出要補的品號</h3>
+<ol>
+  <li>按上方選單的<b class="k">報表</b>，點<strong>產品資料</strong>。</li>
+  <li>按<b class="k">維護補充欄位（網頁）</b>。</li>
+  <li>在「<strong>只看</strong>」選一個欄位，旁邊選「<strong>是空白的</strong>」，按<b class="k">查詢</b>，就只列出那一欄還沒填的品號。也可以用關鍵字、品號、品牌、大分類找。</li>
+</ol>
+<figure class="wide"><img src="img/usage/pd_report_pc.webp" alt="產品資料報表頁，有維護補充欄位、補充欄位修改紀錄按鈕，以及打開的上傳補充欄位區塊" loading="lazy"><figcaption>產品資料報表頁：上面是兩顆按鈕，下面是上傳 Excel 的地方（點一下標題才會打開）。圖中的「Choose File」在您的電腦上是「選擇檔案」</figcaption></figure>
+
+<h3 id="product-web">② 做法一：畫面上直接改</h3>
+<ol>
+  <li>點格子，直接打字。
+    <table>
+      <tr><th>格子顏色</th><th>意思</th></tr>
+      <tr><td>黃底</td><td>還沒填</td></tr>
+      <tr><td>白底</td><td>已經有資料，可以改</td></tr>
+      <tr><td>綠底</td><td>這次改過，還沒存</td></tr>
+      <tr><td>灰底</td><td>鼎新的資料，不能改</td></tr>
+    </table></li>
+  <li>按下方的<b class="k">預覽並儲存</b>，看每一格改之前、改之後對不對。</li>
+  <li>按<b class="k">確認儲存</b>。還要再改就按<b class="k">再改一下</b>。</li>
+</ol>
+<figure class="wide"><img src="img/usage/pd_edit_pc.webp" alt="維護補充欄位的畫面，只看產地是空白的品號，兩格已改成綠底" loading="lazy"><figcaption>只看「產地」空白的品號，已經填了兩格（產品是虛構的）</figcaption></figure>
+<figure class="wide"><img src="img/usage/pd_confirm_pc.webp" alt="儲存前的確認清單，列出每一格改之前和改之後" loading="lazy"><figcaption>按「確認儲存」才會真的存進去</figcaption></figure>
+<div class="warn">一頁有 8 個品號。<strong>換頁或重新查詢之前要先儲存</strong>，不然這一頁改的會不見。</div>
+<div class="tip">欄位太多時，打開「顯示哪些補充欄位」，只勾這次要補的，再按「查詢」。</div>
+
+<h3 id="product-excel">③ 做法二：用 Excel 改</h3>
+<ol>
+  <li>找好品號後，按<b class="k">下載這些品號的 Excel（補齊範本）</b>。會下載全部符合條件的品號，不只畫面上這一頁。</li>
+  <li>在 Excel 填<strong>藍底標題</strong>的欄位，然後存檔。A 欄品號不要動。灰底標題是鼎新的資料，改了也不會存進去。</li>
+  <li>按<b class="k">回到報表</b>，點開<strong>上傳補充欄位（Excel）</strong>，選檔案，按<b class="k">上傳並預覽</b>。</li>
+  <li>看新增、修改、刪除各幾筆。沒問題就按<b class="k">確認寫入</b>。</li>
+</ol>
+<figure class="wide"><img src="img/usage/pd_upload_pc.webp" alt="上傳後的預覽：新增 0 筆、修改 2 筆、刪除 0 筆，下方是確認寫入按鈕" loading="lazy"><figcaption>先看筆數和明細，按「確認寫入」才會存進去</figcaption></figure>
+<div class="warn"><strong>用 Excel 要特別小心</strong>
+  <ul>
+    <li><strong>空白的格子會清掉原本的資料</strong>。預覽的「刪除」不是 0、或明細寫「（清除）」時，請先確認是不是真的要清掉。</li>
+    <li>只想改一欄：留下品號和那一欄，其他藍底欄位<strong>整欄刪掉</strong>再上傳。沒放進檔案的欄位不會動。</li>
+    <li>不要用放很久的舊檔。下載之後別人改過的內容，會被舊檔蓋掉。</li>
+  </ul>
+</div>
+
+<h3>改錯了怎麼辦</h3>
+<ol>
+  <li>在報表頁按<b class="k">補充欄位修改紀錄</b>。每次儲存或上傳都是一筆，按<b class="k">明細</b>可以看每一格改之前、改之後。</li>
+  <li>在最上面那一筆按<b class="k">還原</b>，那一次改的就全部回到之前的樣子。</li>
+</ol>
+<p>只能還原<strong>最新的一筆</strong>。還原前先看修改人，最新的一筆可能是別人改的。只錯一兩格的話，直接在畫面上改回來就好。</p>
+<figure class="wide"><img src="img/usage/pd_history_pc.webp" alt="補充欄位修改紀錄，列出時間、修改人、來源與筆數，最新一筆有還原按鈕" loading="lazy"><figcaption>修改紀錄：誰、什麼時候、用網頁還是 Excel 改的</figcaption></figure>
+
+<h3 id="product-field">要增減欄位的時候</h3>
+<ol>
+  <li>在「上傳補充欄位（Excel）」裡按<b class="k">下載範本</b>，打開「<strong>欄位</strong>」工作表。</li>
+  <li>一列是一個欄位。填名稱、型別（文字、長文字、網址）、級別（一般、成本），由上到下就是顯示的順序。</li>
+  <li>存檔後上傳，看過預覽再按<b class="k">確認寫入</b>。</li>
+</ol>
+<div class="warn"><strong>「欄位」工作表少了哪一列，那個欄位和它的資料就會一起刪掉。</strong>改欄位名稱也一樣，舊名稱的資料不會搬到新名稱。只想加一欄時，其他列都要留著。</div>
+
+<h3>常見問題</h3>
+<table>
+  <tr><th>狀況</th><th>怎麼做</th></tr>
+  <tr><td>看不到「維護補充欄位（網頁）」</td><td>請管理員幫您開「產品資料維護」角色。</td></tr>
+  <tr><td>品名、售價、條碼寫錯</td><td>到鼎新改。每天凌晨 3 點更新，隔天就會看到新的。</td></tr>
+  <tr><td>找不到今天新建的品號</td><td>隔天會自動出現。急著用，請報表管理員按「立即重建」，約 1～2 分鐘。</td></tr>
+  <tr><td>找不到舊的品號</td><td>可能已經失效，勾「包含已失效的品號」再查。</td></tr>
+  <tr><td>儲存時說別人剛改過</td><td>那一格沒有存，其他格有存。重新整理，看過新的內容再改。</td></tr>
+  <tr><td>說不是網址</td><td>連結要以 <code>http://</code> 或 <code>https://</code> 開頭。</td></tr>
+  <tr><td>上傳後出現紅字</td><td>整份都沒有寫入。照紅字改好檔案，再上傳一次。</td></tr>
+</table>
 </section>
 
 <section class="sec">
