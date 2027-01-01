@@ -635,6 +635,7 @@
   <tr><th>想知道什麼</th><th>選這個</th><th>會看到</th></tr>
   <tr><td>今天賣多少、這個月累計多少</td><td><strong>摘要含今天</strong></td><td>今天和結帳月的總金額，部門、PM、品牌的長條圖，品牌 × 部門的表格</td></tr>
   <tr><td>比去年好還是差、達成率多少</td><td><strong>完整比較</strong></td><td>差額與成長率、年度目標達成率、各品牌第一名業務員和客戶、熱賣商品、各品牌前 10 名客戶</td></tr>
+  <tr><td>哪個品牌賺得多、毛利率多少</td><td><strong>完整比較</strong></td><td><a href="#brand-margin">成本與毛利</a>的圖和表，排行也會列毛利率</td></tr>
 </table>
 
 <h3>摘要含今天</h3>
@@ -653,15 +654,42 @@
 <p>點<strong>品牌名稱</strong>，會列出這個品牌各分類的小計。勾<strong>拆部門</strong>，每個品牌會再分部門。</p>
 <figure class="wide"><img src="img/usage/brand_full_pc.webp" alt="完整比較：各品牌本期、比較期、差額、成長率、占比" loading="lazy"><figcaption>完整比較（電腦畫面，品牌與數字是虛構的）</figcaption></figure>
 
+<h3 id="brand-margin">成本與毛利</h3>
+<p>「完整比較」預設勾選<strong>顯示成本與毛利</strong>，不需要看時取消勾選再按<b class="k">查詢</b>。「摘要含今天」沒有成本與毛利。</p>
+<ul>
+  <li><strong>長條</strong>是未稅銷售額，灰色是成本，藍色是毛利。虧損時是紅色，並寫「虧損」。</li>
+  <li><strong>圓點</strong>是毛利率，越右邊越高。實心是本期，空心是比較期，虛線是全公司。手機不畫圓點，直接看數字。</li>
+  <li><strong>▲▼</strong>是毛利率比去年（或上一期）高或低幾個百分點。</li>
+  <li><strong>成本含贈品</strong>預設勾選。取消勾選，贈品的成本就不算。</li>
+  <li><strong>暫估</strong>表示有還沒月結的月份，成本之後可能會變。</li>
+  <li><strong>毛利率＝（未稅銷售額－成本）÷未稅銷售額</strong>。其他表格的金額是含稅的，不能拿來反推毛利率。</li>
+  <li>毛利率空白，表示沒有成本資料（例如運費），或未稅銷售額不是正數。</li>
+</ul>
+<figure class="wide"><img src="img/usage/brand_margin_pc.webp" alt="成本與毛利：每個品牌一列，左邊是成本與毛利的長條，右邊是本期與去年的毛利率圓點，下方是明細表" loading="lazy"><figcaption>成本與毛利（電腦畫面，品牌與數字是虛構的）。下載的 Excel 有表格，沒有這張圖</figcaption></figure>
+<div class="cols">
+  <figure><img src="img/usage/brand_margin_phone.webp" alt="手機上的成本與毛利，每個品牌一條長條與毛利率" loading="lazy"><figcaption>手機畫面：長條、毛利率、比去年差幾個百分點</figcaption></figure>
+  <div class="txt">
+    <h3 id="brand-half">會計半年報</h3>
+    <p>對會計帳時，在「完整比較」的<strong>會計半年報</strong>填起始年月（西元），例如 202601，再按<b class="k">查詢</b>。</p>
+    <ul>
+      <li>從那個月 1 日起算 6 個月，和接下來的 6 個月比。</li>
+      <li>202601 是 1/1～6/30 比 7/1～12/31；202510 是 10/1～3/31 比 4/1～9/30。</li>
+      <li>用實際日期計算，<strong>不看結帳日</strong>，所以和結帳月加總的數字可能不同。</li>
+      <li>第一名、熱賣商品也改成排這 6 個月。年度目標仍依結帳月計算。</li>
+      <li>不需要時留空白。</li>
+    </ul>
+  </div>
+</div>
+
 <h3>看數字前要知道</h3>
 <ul>
   <li><strong>資料到什麼時候</strong>：「摘要含今天」算到按下查詢的那一刻，「完整比較」算到昨天。</li>
   <li><strong>月份是結帳月</strong>：每個部門依自己的結算日切。已經結帳的部門，之後的單算下個月，畫面會寫明。</li>
   <li><strong>比較期是完整的期間</strong>：這個月還沒過完時，是拿目前累計和去年整個月比，成長率會偏低。</li>
-  <li><strong>金額</strong>：已確認的銷貨減銷退，含稅。回饋金和銷折預設不算；要算進去，打開「排除品號」取消勾選。</li>
+  <li><strong>金額</strong>：已確認的銷貨減銷退，含稅（成本與毛利那一段用未稅）。回饋金和銷折預設不算；要算進去，打開「排除品號」取消勾選。</li>
   <li><strong>「其他」</strong>：還沒有歸到品牌的商品分類。</li>
 </ul>
-<div class="warn">報表內容是公司機密，請不要外傳。</div>
+<div class="warn">報表內容是公司機密，而且含成本，請不要外傳。下載的 Excel 也一樣。</div>
 </section>
 
 <section class="sec" id="product">
